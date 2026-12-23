@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Page not found | Ombline de Vanssay</title>
+<meta name="robots" content="noindex">
+<script>/* /about, /portfolio or /stretchy-jeans typed without the # still lead to the right page */
+{const s=location.pathname.replace(/^\/+|\/+$/g,'').toLowerCase();
+if(['about','work','portfolio','sponsors','collaborate','festival-tour','rouge-crepuscule','stretchy-jeans','bodies-in-flux','operation-piece-jaune','mean-girls','pere-noel','espoir','childrens-theatre','modern-lyrical-jazz','adult-beginners','freelance-consultant'].includes(s))location.replace('/#'+s)}</script>
+<link rel="preload" as="image" href="/m/s033.webp">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=DM+Serif+Display:ital@0;1&display=swap">
+<style>
+:root{--cream:#F5EBDD;--blue:#223159;--red:#B23A22;--saffron:#E6A23C;--g:max(4vw,18px);--flow:cubic-bezier(.22,.8,.2,1)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;grid-template-rows:auto 1fr auto;background:var(--red);color:var(--cream);font:clamp(17px,1.2vw,22px)/1.5 'DM Sans',system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}:focus-visible{outline:2px solid var(--saffron);outline-offset:4px}
+.logo{justify-self:start;margin:10px var(--g);font:clamp(20px,1.3vw,24px)/44px 'DM Serif Display',Georgia,serif}
+/* the opening of the site again: two halves part, and she jumps in between, in place of the zero */
+.n{--h:min(56svh,42vw);place-self:center;display:flex;align-items:center;gap:calc(var(--h)*.07);font:400 var(--h)/1 'DM Serif Display',Georgia,serif;letter-spacing:-.02em}
+.n i{font-style:italic}.n span{display:block;width:calc(var(--h)*.68);height:var(--h);overflow:hidden;animation:cut .9s .15s cubic-bezier(.76,0,.18,1) backwards}
+.n img{display:block;width:calc(var(--h)*.68);height:100%;object-fit:cover;object-position:62% 45%;animation:near 3s cubic-bezier(.3,.4,.5,1) both}
+@keyframes cut{from{width:0}}@keyframes near{from{transform:scale(1.1)}to{transform:scale(1.02)}}
+.t{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:22px 40px;padding:0 var(--g) clamp(24px,3vw,54px);animation:up .9s .55s var(--flow) backwards}
+@keyframes up{from{opacity:0;transform:translateY(30px)}}
+h1{margin:0 0 .15em;font:400 clamp(32px,3.4vw,64px)/1.08 'DM Serif Display',Georgia,serif;text-wrap:balance}p{margin:0}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px;font-weight:500}
+.b{padding:10px 24px;background:var(--cream);color:var(--blue);transition:background .35s}
+.l{line-height:44px;background:linear-gradient(currentColor,currentColor) 0 82%/0 1px no-repeat;transition:background-size .5s var(--flow)}
+@media(hover:hover){.b:hover{background:var(--saffron)}.l:hover{background-size:100% 1px}}
+@media(max-width:700px){.n{--h:min(46svh,50vw)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="logo" href="/">Ombline <i>de Vanssay</i></a>
+<div class="n" aria-hidden="true">4<span><img src="/m/s033.webp" alt=""></span><i>4</i></div>
+<main class="t"><div><h1 data-fr="Cette page a quitté la scène.">This page has left the stage.</h1><p data-fr="Elle a changé d’adresse, ou n’a jamais existé.">It has moved, or it never existed.</p></div>
+<nav><a class="b" href="/" data-fr="Retour à l’accueil">Back to the home page</a><a class="l" href="/#work" data-fr="Projets">Projects</a><a class="l" href="/#portfolio">Portfolio</a><a class="l" href="/#collaborate" data-fr="Me contacter">Contact me</a></nav></main>
+<script>if(/^fr/i.test(navigator.language)){document.documentElement.lang='fr';document.title='Page introuvable | Ombline de Vanssay';document.querySelectorAll('[data-fr]').forEach(e=>e.textContent=e.dataset.fr)}</script>
+</body>
+</html>
