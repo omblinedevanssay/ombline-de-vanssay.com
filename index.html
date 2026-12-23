@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ombline de Vanssay</title>
+<meta name="description" content="Ombline de Vanssay, contemporary dancer, movement director and educator based in Copenhagen.">
+<link rel="canonical" href="https://ombline-de-vanssay.com/">
+<meta property="og:title" content="Ombline de Vanssay">
+<meta property="og:description" content="Contemporary dancer, movement director and educator based in Copenhagen.">
+<meta property="og:image" content="https://ombline-de-vanssay.com/m/hero.jpg">
+<meta property="og:url" content="https://ombline-de-vanssay.com/">
+<link rel="preload" as="image" href="m/hero.jpg"><link rel="preload" as="image" href="m/p1737.webp"><link rel="preload" as="image" href="m/s006.webp"><link rel="preload" as="image" href="m/p0610.webp"><link rel="preload" as="image" href="m/r3012.webp"><link rel="preload" as="image" href="m/s033.webp"><link rel="preload" as="image" href="m/p0302.webp"><link rel="preload" as="image" href="m/k66.webp"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=DM+Serif+Display:ital@0;1&display=swap">
+<style>
+:root{color-scheme:light;--cream:#F5EBDD;--blue:#223159;--beige:#DBB895;--red:#B23A22;--teal:#17635F;--pink:#F07F90;--saffron:#E6A23C;--g:max(4vw,18px);--e:cubic-bezier(.76,0,.18,1);--flow:cubic-bezier(.22,.8,.2,1)}
+*{box-sizing:border-box;min-width:0}
+html{--hh:64px;--h1:clamp(33px,3.2vw,58px);scroll-padding-top:64px;scrollbar-width:none}html::-webkit-scrollbar{display:none}
+body{margin:0;background:var(--cream);color:var(--blue);font:17px/1.6 'DM Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'DM Serif Display',Georgia,serif;font-weight:400;line-height:1.04;margin:0;text-wrap:balance}
+h2{font-size:var(--h1)}
+p{margin:0 0 1em;max-width:62ch}a{color:inherit;text-underline-offset:5px}
+img,video{display:block;width:100%;height:100%;object-fit:cover}
+[hidden]{display:none!important}
+.band{padding:clamp(72px,11vw,160px) var(--g)}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 20px;border:1px solid currentColor;background:none;color:inherit;font:500 15px 'DM Sans',sans-serif;text-decoration:none;cursor:pointer;transition:background .3s,color .3s}
+.btn.red,.btn.pri,.btn.saf{background-color:var(--red);border-color:var(--red);color:var(--cream)}
+
+.btn[disabled]{opacity:.7;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}
+.date{display:inline-block;color:var(--teal);font-weight:500}
+:focus-visible{outline:2px solid var(--saffron);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}#load{display:none}}
+
+@media(hover:hover){.mos button:hover img,.mos button:hover video{transform:none}
+}
+.mos button:focus-visible{outline-offset:4px}.card:focus-visible{outline-offset:8px}
+</style>
+</head>
+<body>
+
+<style>
+#load{position:fixed;inset:0;z-index:50;color:var(--cream);cursor:pointer;overflow:hidden;animation:gone .01s 12s forwards}
+@keyframes gone{to{visibility:hidden;opacity:0}}
+#load .red{position:absolute;inset:0;background:var(--red)}
+#win{position:absolute;overflow:hidden;transition:opacity .14s}#win img{position:absolute;inset:0;opacity:0;will-change:transform,opacity;transition:opacity .18s ease-out;animation:near 3.4s cubic-bezier(.3,.4,.5,1) both}#win img.on{opacity:1}
+/* one slow zoom shared by all the photos: it never starts again when the photo changes */
+@keyframes near{from{transform:scale(1.1)}to{transform:scale(1.02)}}
+#load b{position:absolute;left:0;top:50%;font:400 5vw/1.3 'DM Serif Display',serif;letter-spacing:-.02em;white-space:nowrap;will-change:transform;opacity:0}#lb{font-style:italic!important}
+#load b span{display:inline-block;animation:up .75s calc(var(--i)*.02s) var(--flow) backwards}
+@keyframes up{from{opacity:0;transform:translateY(60%)}}
+@media(max-aspect-ratio:1/1){#load b{font-size:13.5vw}}
+</style>
+<div id="load" aria-hidden="true"><div id="win"></div><div class="red" id="red"></div><b id="la">Ombline</b><b id="lb">de Vanssay</b></div>
+<script>/* the opening only plays for someone arriving on the hero: not on another page, nor further down after a reload */
+{let y=0;const q=location.hash||'#top';try{const s=JSON.parse(sessionStorage.getItem('odv')||'{}');if(s.h===q&&Date.now()-s.t<6e5)y=s.y|0}catch(e){}
+if(q!=='#top'||y>200)document.getElementById('load').remove();document.documentElement.dataset.y=y}</script>
+
+<style>
+header{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:64px;padding:0 var(--g);transition:background .4s,transform .4s cubic-bezier(.2,.8,.2,1);color:var(--blue)}.nohd{--hh:0px}.nohd header:not(:has(:focus-visible)){transform:translateY(-101%)}
+header.on{background:var(--cream)}header:not(.on):not(:has(nav.open)){color:var(--cream)}[data-at=home] header:not(.on):not(:has(nav.open)) .logo{opacity:0;pointer-events:none}header:has(nav.open){color:var(--blue);background:var(--cream)}
+header a{text-decoration:none}.logo{font:22px 'DM Serif Display',serif}
+nav{display:flex;gap:28px;font-size:16px}nav a{padding:11px 0;background:linear-gradient(var(--red),var(--red)) 0 80%/0 1.5px no-repeat;transition:background-size .35s}nav a:hover,nav a[aria-current]{background-size:100% 1.5px}
+.lang{white-space:nowrap}.lang{font-size:14px}.lang button,#menu{background:none;border:0;color:inherit;font:16px 'DM Sans',sans-serif;min-height:44px;min-width:36px;padding:0 4px;cursor:pointer}
+.lang button{font-size:14px!important;min-width:30px!important}.lang{opacity:.85;transition:opacity .3s}.lang:hover,.lang:focus-within{opacity:1}.lang button{opacity:.65}.lang button:hover,.lang [aria-pressed=true]{opacity:1}
+#menu{display:none}
+.logo{white-space:nowrap}@media(max-width:400px){.logo{font-size:19px}header{gap:10px}}@media(max-width:1080px){#menu{display:block;position:relative;z-index:2}.lang{margin-left:auto;position:relative;z-index:2}
+nav{position:fixed;inset:0;background:var(--cream);color:var(--blue);flex-direction:column;justify-content:center;gap:6px;padding:var(--g);clip-path:inset(0 0 100% 0);visibility:hidden;transition:clip-path .6s var(--e),visibility 0s .6s}
+nav.open{clip-path:inset(0);visibility:visible;transition:clip-path .6s var(--e)}nav a{font:clamp(34px,10vw,56px)/1.1 'DM Serif Display',serif}.logo{position:relative;z-index:2}}
+</style>
+<header id="hd"><a class="logo" href="#top">Ombline <i>de Vanssay</i></a>
+<nav id="nav"><a href="#about" data-fr="À propos">About me</a><a href="#work" data-fr="Projets">Projects</a><a href="#collaborate" data-fr="Collaborez avec moi">Collaborate with me</a><a href="#portfolio">Portfolio</a><a href="#sponsors" data-fr="Sponsors et partenaires">Sponsors and partners</a></nav>
+<div class="lang"><button id="en" aria-pressed="true">EN</button>/<button id="fr" aria-pressed="false">FR</button></div><button id="menu" aria-expanded="false" aria-controls="nav">Menu</button></header>
+<button id="peek" aria-label="Menu" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg>Menu</button>
+
+<div id="cur" aria-hidden="true"></div>
+<style>
+@media(min-width:1081px){header{display:grid;grid-template-columns:1fr auto 1fr}.logo{justify-self:start}.lang{justify-self:end;grid-column:3}}
+header{view-transition-name:hd}::view-transition{pointer-events:none}::view-transition-group(*){animation-duration:.2s}::view-transition-old(root),::view-transition-new(root){animation-duration:.2s;animation-timing-function:ease-out}
+.logo{transition:opacity .5s}header:not(.on) nav a,header:not(.on) .lang{text-shadow:0 0 14px #0007}nav.open a,header:has(nav.open) .lang{text-shadow:none!important}
+.ar{flex:none;fill:none;stroke:currentColor}
+.more{display:inline-flex;align-items:center;gap:12px;min-height:44px;font:clamp(20px,1.5vw,28px)/1.2 'DM Serif Display',serif}
+.jump a,.card{text-decoration:none}.card{color:inherit}.say,#home .cap p,#home .lead{margin-bottom:0}.sh{position:relative;overflow:hidden;background:var(--beige)}.sh img{position:absolute;inset:0;will-change:transform}
+.sh img+img{opacity:0;transition:opacity .32s ease-out}.sh img+img.on{opacity:1}
+.in>*{transition:opacity 1.2s,transform 1.4s var(--flow);transition-delay:calc(var(--k,0)*.12s)}.in:not(.seen)>*{opacity:0;transform:translateY(36px)}
+.fil{display:flex;flex-wrap:wrap;align-items:center;gap:10px;background:var(--cream)}
+.fil span{font-weight:500;margin-right:10px}
+.fil button{display:inline-flex;align-items:center;gap:9px;min-height:46px;padding:8px 20px;border:1.5px solid var(--blue);background:var(--cream);color:var(--blue);font:500 16px 'DM Sans',sans-serif;cursor:pointer;transition:background .25s,color .25s}
+.fil button small{font-size:13px;opacity:.75}
+@media(hover:hover){.fil button:hover{background:var(--beige)}}.fil button[aria-pressed=true]{background:var(--blue);color:var(--cream)}
+@media(max-width:700px){.fil{gap:6px;width:100%}.fil span,.fil small{display:none!important}.fil button{font-size:14px;min-height:44px;padding:6px 0;flex:1 1 auto;justify-content:center}}
+</style>
+<style>
+.mos>div{display:flex}.mos button{clip-path:inset(0);transition:clip-path .55s cubic-bezier(.2,.9,.2,1)}@media(hover:hover){.mos button:hover{clip-path:inset(9px)}}
+.mos button,.mos .v{flex:calc(var(--r)*10) 1 0;aspect-ratio:var(--r);position:relative;border:0;padding:0;background:var(--beige);overflow:hidden}.mos button{cursor:pointer}
+.mos img,.mos video{position:absolute;inset:0;transition:transform 1.2s var(--e)}
+#box{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:var(--cream);color:var(--blue)}#box::backdrop{background:var(--cream)}
+#box img{object-fit:contain;padding:64px 0 84px}#box .row{position:absolute;inset:auto var(--g) 18px;justify-content:center}
+</style>
+<style>
+/* one screen, no more */
+#p-collaborate .coll{--p:clamp(28px,4.6svh,72px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);height:100svh;min-height:540px;box-sizing:border-box}
+#p-collaborate .coll>.pic{position:relative;margin:var(--p) 0 var(--p) var(--g)}#p-collaborate .coll>.pic img{position:absolute;inset:0;object-position:50% 50%}
+#p-collaborate .coll>div:last-child{padding:var(--p) var(--g);display:flex;flex-direction:column;min-height:0}#p-collaborate .coll h2{line-height:1;margin-top:-.14em}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}#p-collaborate form{gap:clamp(10px,2svh,22px) 32px;margin-top:clamp(14px,3svh,34px)}form>*{grid-column:1/-1}form>.f:has(#name),form>.f:has(#email){grid-column:auto}fieldset{border:0;padding:0;margin:0}legend,label.f{font-weight:500;padding:0}
+form input:not([type=radio]),textarea{display:block;width:100%;background:none;border:0;border-bottom:1px solid var(--blue);border-radius:0;color:inherit;font:17px/1.5 'DM Sans',sans-serif;min-height:44px;padding:6px 0}textarea{resize:none}
+.k label{display:inline-flex;gap:8px;align-items:center;min-height:44px;cursor:pointer}.k input{accent-color:var(--red);width:18px;height:18px}
+.ok{background:var(--saffron);padding:16px 20px;margin:0}
+@media(max-width:800px){#p-collaborate .coll{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(110px,1fr) auto;height:auto;min-height:100svh}#p-collaborate .coll>.pic{margin:20px var(--g) 0}#p-collaborate .coll>div:last-child{padding-block:18px 22px}#p-collaborate .coll .lead{font-size:18px;margin-top:8px!important}#p-collaborate form{gap:8px 20px;margin-top:10px}#p-collaborate textarea{height:58px}.k .row{gap:0 16px}.k label{font-size:15px}}
+</style>
+<main id="home">
+<style>
+.hero{position:relative;height:100svh;min-height:520px;overflow:hidden;background:#2b221c;color:var(--cream)}
+.hero video{position:absolute;inset:0;object-position:50% 22%}
+.hero::after{content:'';position:absolute;inset:55svh 0 0;background:linear-gradient(#1a120d00,#1a120d99 45svh)}
+.hero .fr{position:absolute;inset:0 0 auto;height:100svh;z-index:2}
+.hero h1{position:absolute;left:var(--g);bottom:clamp(14px,1.8vw,34px);font-size:clamp(34px,4.9vw,92px);line-height:1.16;letter-spacing:-.02em;white-space:nowrap}
+@media(min-width:1081px){nav{transition:opacity .7s var(--flow)}}
+/* during the opening only the video shows through; her name and the menu arrive once it has filled the screen */
+.hero h1,.jump a,.lang,#menu{transition:opacity .7s var(--flow),translate .9s var(--flow),background .5s}.jump a:nth-child(2){transition-delay:.12s}.jump a:nth-child(3){transition-delay:.24s}.jump a:hover{transition-delay:0s}
+.wait .hero h1,.wait .jump a,.wait header>*{opacity:0}.wait .hero h1{translate:0 40px}.wait .jump a{translate:-40px 0}
+.jump{position:absolute;left:var(--g);top:92px;display:grid;justify-items:start;text-shadow:0 0 14px #0008}
+.jump a{display:flex;align-items:center;gap:12px;min-height:46px;font:clamp(20px,1.5vw,28px)/1.1 'DM Serif Display',serif;transition:translate .9s var(--flow)}.jump a:hover{translate:12px 0}
+.jump .ar{rotate:90deg;width:.85em;height:.85em}
+@media(max-width:700px){.hero h1{font-size:10.6vw}.jump{top:auto;bottom:calc(20px + 14vw)}.jump a{min-height:42px;font-size:19px}}
+</style>
+<section class="hero" id="top"><video id="vid" src="m/hero.mp4" poster="m/hero.jpg" muted loop playsinline preload="auto" aria-label="Ombline improvising in a studio, in red trousers"></video><div class="fr"><h1 id="hn">Ombline <i>de Vanssay</i></h1><div class="jump" id="jump"></div><a class="cue" href="#o-dancer"><span data-fr="Défiler">Scroll</span><i><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></i></a></div></section>
+
+<style>
+/* half photo, half text, like the original, but nothing stops the scroll: each photo comes in beside the last before it has left */
+.mv{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;margin-bottom:-22svh}.mv:last-child{margin-bottom:0}
+.mv .im{height:122svh;min-height:680px}.mv .d{order:-1;padding:0 var(--g)}.mv:nth-child(2) .d{order:1}
+.mv p{font-size:clamp(18px,1.4vw,24px);line-height:1.5;max-width:26ch;margin:22px 0 36px}
+.row{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
+@media(max-width:800px){.mv{display:block;margin:0 0 52px}.mv .im{height:120vw;min-height:0}.mv .d{padding:26px var(--g) 0}.mv p{margin:14px 0 24px}}
+</style>
+<section id="four" aria-label="How I can help"></section>
+
+<style>
+.saw{display:grid;place-items:center;padding:24svh var(--g) 20svh}
+.say{font:clamp(28px,3.7vw,66px)/1.24 'DM Serif Display',serif;max-width:18em;text-align:center;text-wrap:balance}.say span{opacity:.15}
+.stage{position:relative;height:100svh;min-height:560px;background:#0a0d1b;color:var(--cream);overflow:hidden}.stage>img{position:absolute;inset:0;object-position:62% 0;transform-origin:55% 30%}
+.stage .arc{position:absolute;z-index:2;left:var(--g);bottom:clamp(24px,3vw,54px);font:clamp(23px,1.9vw,36px)/1.2 'DM Serif Display',serif}
+@media(max-width:900px){.saw{padding:14svh var(--g)}.stage{height:135vw;min-height:0}}
+</style>
+<section><div class="saw"><p class="say" id="say" data-fr="Danseuse contemporaine, convaincue que le mouvement peut transformer, inspirer et rapprocher les gens.">Contemporary dancer, convinced that movement can transform, inspire and bring people together.</p></div>
+<div class="stage"><img id="stg" src="m/k59.webp" alt="Ombline on stage in red light, both arms raised"><a class="more" href="#about"><span data-fr="En savoir plus sur moi">More about me</span><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a></div></section>
+
+<style>
+#sec-work{padding:9svh var(--g) 0}
+#cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px 1.6vw;margin-top:36px}
+.card{display:block}.ph{aspect-ratio:5/6}
+.cap{padding-top:16px}.cap h3{font-size:clamp(20px,1.6vw,30px);line-height:1.2;width:fit-content;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .8s var(--flow)}.cap p{margin-top:4px;font-size:16px;line-height:1.4;color:var(--teal)}.card:hover h3{background-size:100% 1px}
+#more{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 34px;padding:60px 0 0}
+@media(max-width:700px){#cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 12px;margin-top:22px}.ph{aspect-ratio:4/5}.cap{padding-top:10px}.cap h3{font-size:18px}.cap p{font-size:14px}#more{padding-top:44px}}
+</style>
+<section id="sec-work"><h2 data-fr="Projets">Projects</h2><div id="cards"></div><div id="more"><a class="btn" href="#work" data-see="all" data-fr="Voir les 12 projets">See all 12 projects</a><a href="#portfolio" data-fr="Voir le portfolio">See the portfolio</a></div></section>
+
+<style>
+#home .coll{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:5vw;align-items:stretch;padding:20svh var(--g) 12svh}#home .coll .pic{min-height:600px;position:relative}#home .coll .pic img{position:absolute;inset:0}
+#home .coll .lead{margin-top:16px;max-width:23em}
+#home form{gap:18px 34px;margin-top:30px}
+.ok{background:var(--saffron);padding:16px 20px}
+#home>section:not(.hero){background:var(--cream)}
+@media(max-width:800px){#home .coll{grid-template-columns:minmax(0,1fr);padding:80px var(--g) 60px;gap:26px}#home .coll .pic{height:auto;min-height:0;aspect-ratio:1}#home form{gap:18px 20px}}
+</style>
+<section class="coll" id="sec-collaborate"><div class="pic sh"><img src="m/s012.webp" style="object-position:50% 60%" alt="Ombline reaching both hands towards the camera"></div><div><div class="in"><h2 data-fr="Collaborez avec moi">Collaborate with me</h2><p class="lead" style="--k:1" data-fr="Les plus belles œuvres naissent de rencontres et de collaborations.">The most beautiful works are born from encounters and collaboration.</p></div>
+<form id="form"><fieldset class="k"><legend data-fr="Je vous écris pour">I am writing about</legend><div class="row"><label><input type="radio" name="kind" id="k-collaborate" value="collaborate" checked><span data-fr="Collaborer">Collaborate</span></label><label><input type="radio" name="kind" id="k-sponsor" value="sponsor"><span>Sponsor</span></label><label><input type="radio" name="kind" id="k-teaching" value="teaching"><span data-fr="Cours">Teaching</span></label></div></fieldset>
+<label class="f half"><span data-fr="Nom">Name</span><input id="name" required autocomplete="name"></label><label class="f half"><span data-fr="E-mail">Email</span><input id="email" type="email" required autocomplete="email"></label><label class="f"><span data-fr="Organisation (facultatif)">Organisation (optional)</span><input id="org" autocomplete="organization"></label><label class="f"><span>Message</span><textarea id="msg" rows="2" required></textarea></label>
+<div><button class="btn red" data-fr="Envoyer">Send</button></div><p class="ok" id="ok" role="status" hidden data-fr="Votre messagerie s’ouvre avec le message prêt à envoyer. Sinon, écrivez à ombline.devanssay@gmail.com.">Your email app opens with the message ready to send. If not, write to ombline.devanssay@gmail.com.</p></form></div></section>
+</main>
+
+<style>
+#project{padding-top:64px}#project .date{color:var(--teal);font-weight:500}#project small{font-size:14px;color:var(--teal)}
+.tale{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 calc(2*var(--g));padding:clamp(36px,5vw,90px) var(--g) clamp(48px,6vw,110px);align-items:start}.tale blockquote{margin:0;position:sticky;top:clamp(90px,16svh,160px)}.tale blockquote p{font:clamp(24px,2.15vw,40px)/1.28 'DM Serif Display',serif;max-width:17em;margin:-.2em 0 0;text-wrap:balance}.tale cite{display:block;margin-top:16px;font-style:normal;color:var(--teal)}.tale>div p{font-size:clamp(17px,1.15vw,22px);line-height:1.65;max-width:35em;margin:0 0 1.15em}.tale>div p:last-child{margin:0}@media(max-width:800px){.tale{grid-template-columns:minmax(0,1fr);gap:30px;padding-top:0}.tale blockquote{position:static}}
+.more-in{padding:clamp(20px,3vw,50px) var(--g) clamp(40px,5vw,84px)}.more-in.has{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(36px,5vw,90px);align-items:start}
+.cred h2{font-size:clamp(21px,1.6vw,29px);margin-bottom:18px}.cred dl{margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:14px 40px}.cred dt{font-size:15px;color:var(--teal)}.cred dd{margin:0;font-weight:500}
+.has .cred dl{grid-template-columns:minmax(0,1fr);gap:11px}
+.yt{position:relative;aspect-ratio:16/9;background:#0a0d1b;overflow:hidden}.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.yt a{position:absolute;inset:0;color:var(--cream);display:grid;place-items:center;text-decoration:none}.yt img{position:absolute;inset:0;object-position:60% 50%}
+.yt a>span{position:absolute;left:20px;bottom:20px;display:flex;align-items:center;gap:12px;font-weight:500;background:var(--cream);color:var(--blue);padding:8px 18px 8px 8px}.yt svg{width:44px;height:44px;padding:11px 9px 11px 13px;border-radius:50%;background:var(--red);fill:var(--cream);transition:transform .3s}.yt a:hover svg{transform:scale(1.08)}
+#project .mos{padding:0 var(--g)}.gal{display:flex;justify-content:center;padding:0 var(--g)}.gal>*{height:min(86svh,900px);width:auto;max-width:none;min-width:0}
+/* a project with a film opens on the film */
+.duo.film{grid-template-columns:minmax(0,7fr) minmax(0,5fr);min-height:0;align-items:start}.duo.film>.yt{margin:var(--p) 0 var(--p) var(--g)}.duo.film .end{margin-top:0;padding-top:12px}
+@media(max-width:800px){.duo.film>.yt{margin:20px var(--g) 30px}.more-in.has{grid-template-columns:minmax(0,1fr)}.more-in.has,.more-in{padding-top:10px}.gal{flex-direction:column}.gal>*{height:auto;width:100%}}
+.pn{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px;margin:clamp(50px,7vw,110px) var(--g) 0;padding:26px 0 clamp(50px,6vw,90px);border-top:1px solid #22315933}
+.pn a{display:flex;align-items:center;gap:16px;min-height:44px;text-decoration:none;width:fit-content}.pn a:last-child{justify-self:end;text-align:right}.pn small{display:block;font-size:14px}.pn b{font:400 clamp(18px,1.6vw,25px)/1.2 'DM Serif Display',serif}.pn a:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}.pn .pv .ar{rotate:180deg}.pn .mid{text-decoration:underline}
+@media(max-width:700px){.pn{grid-template-columns:1fr 1fr}.pn .mid{grid-column:1/-1;grid-row:2;justify-self:center}.pn .ar{display:none}}
+</style>
+<style>
+/* moving between pages: the project page lies over the old one while its photo travels; two flat panels part for the rest */
+[tabindex="-1"]:focus{outline:none}
+@media(min-width:801px) and (max-height:760px){#p-collaborate .coll .lead{font-size:18px;margin-top:8px!important}#p-collaborate textarea{height:52px}#p-collaborate form{gap:6px 28px;margin-top:10px}#p-collaborate .k{display:flex;align-items:center;gap:20px}#p-collaborate .k legend{float:left;margin-right:20px}}
+/* photo and text side by side, on the same grid as the form: same top, same bottom */
+.duo{--p:clamp(28px,4.6svh,72px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:calc(100svh - 64px);box-sizing:border-box}
+.duo>.pic{position:relative;margin:var(--p) 0 var(--p) var(--g)}.duo>.pic img{position:absolute;inset:0}
+.duo>div:last-child{margin:var(--p) var(--g);display:flex;flex-direction:column}
+.duo h1{font-size:var(--h1);line-height:1;margin:-.14em 0 clamp(16px,2.8svh,34px)}
+.duo p{font-size:clamp(16px,1.1vw,21px);line-height:1.6;max-width:36em;margin:0 0 1.1em}.duo .lead{font-size:clamp(20px,1.7vw,31px);line-height:1.3;max-width:24em}
+.duo .end{margin-top:auto;padding-top:18px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 30px}
+@media(max-width:800px){.duo{display:block;min-height:0;padding-bottom:56px}.duo>.pic{height:108vw;margin:20px var(--g) 30px}.duo>div:last-child{margin:0 var(--g)}.duo .end{padding-top:14px}}
+#p-collaborate{padding-top:64px}#p-collaborate .coll{height:calc(100svh - 64px);min-height:476px}@media(max-width:800px){#p-collaborate .coll{height:auto;min-height:calc(100svh - 64px)}}
+</style>
+<dialog id="box" aria-label="Photo"><img alt="Ombline de Vanssay"><div class="row"><button class="btn" data-b="-1" data-fr="Précédente">Previous</button><button class="btn" data-b="0" data-fr="Fermer">Close</button><button class="btn" data-b="1" data-fr="Suivante">Next</button></div></dialog>
+<style>
+#p-about{padding-top:64px}
+#p-about .more{font-size:clamp(18px,1.2vw,23px)}
+#p-about .cvb{gap:10px}#p-about .cvb .ar{width:18px;height:18px;transform:none}
+@media(min-width:801px){#p-about .duo{align-items:start}#p-about .pic{position:sticky;top:0;margin:0 0 0 var(--g);padding:var(--p) 0;height:calc(100svh - 64px);box-sizing:border-box;top:32px}#p-about .pic img{inset:var(--p) 0;height:calc(100% - 2*var(--p))}#p-about .end{margin-top:clamp(16px,2vw,34px)}}
+#p-about .lead{margin-bottom:1.1em}
+</style>
+<main id="p-about" class="page" hidden><div class="duo">
+<div class="pic"><img src="m/s032.webp" style="object-position:50% 22%" alt="Ombline in a bright studio, one arm raised, looking over her shoulder"></div>
+<div><h1 data-fr="À propos">About me</h1>
+<p class="lead" data-fr="Ayant grandi dans différents pays et continents, beaucoup de choses ont toujours été instables et incertaines pour moi. Une chose néanmoins était sûre : j’avais besoin de danser.">Growing up in different countries and continents, many things were always unstable and uncertain for me. One thing was sure, though: I needed to dance.</p>
+<p data-fr="Je commence les cours de danse à 7 ans, de retour en Europe, à Bruxelles, après deux ans à Madagascar. Très vite, je crée des chorégraphies pour mes petites sœurs. Sans pouvoir vraiment l’expliquer, danser est ma manière d’être moi et de m’exprimer.">I started dance classes at 7, back in Europe, in Brussels, after two years in Madagascar. Very soon I was creating choreographies for my little sisters. I cannot really explain it, but dancing is my way of being myself and expressing myself.</p>
+<p data-fr="À 11 ans, je pars vivre au Rwanda. Pendant trois ans, je prends tous les cours que je peux à City Arts Kigali, et je commence la danse contemporaine. J’y découvre aussi MindLeaps, une organisation qui utilise la danse pour aider des enfants et des jeunes défavorisés à réussir dans leur éducation. J’ai été profondément marquée par leur sourire permanent, leur énergie communicative et leur soif d’apprendre.">When I was 11, we moved to Rwanda. For three years I took every class I could at City Arts Kigali, and began contemporary dance. There I also discovered MindLeaps, an organisation that uses dance to help disadvantaged children and young people succeed in their education. Their constant smiles, their energy and their thirst for learning marked me deeply.</p>
+<p data-fr="Grâce à cette expérience, j’ai compris que la danse va bien au-delà du mouvement : elle peut donner confiance, créer du lien et ouvrir de nouvelles perspectives.">Thanks to this experience, I understood that dance goes far beyond movement: it can give confidence, create bonds and open new perspectives.</p>
+<p data-fr="J’avais tant besoin de danser qu’à 14 ans, je quitte ma famille pour un parcours danse et études à Nantes, en internat. À 16 ans, de retour à Bruxelles, j’intègre la section préprofessionnelle de Choreart, qui confirme mon envie de danser professionnellement. Je me forme ensuite à Paris, à Choreia Arts Studio, où je découvre aussi la danse moderne, la comédie musicale et le chant.">I needed to dance so much that at 14 I left my family to join a dance and study programme in Nantes, as a boarder. At 16, back in Brussels, I entered the pre-professional section at Choreart, which confirmed my wish to dance professionally. I then trained in Paris, at Choreia Arts Studio, where I also discovered modern dance, musical theatre and singing.</p>
+<p data-fr="Je vis aujourd’hui à Copenhague, où je me forme à la Copenhagen Contemporary Dance School. Nous ne sommes que 30 élèves, venus d’horizons différents, et nous dansons ensemble tous les jours. Cette école me fait énormément grandir comme danseuse et m’aide à trouver ce que je veux représenter. En parallèle, je termine un BBA à l’EDHEC, spécialisé en marketing.">I now live in Copenhagen, where I train at the Copenhagen Contemporary Dance School. We are only 30 students, from all backgrounds, and we dance together every day. This school helps me grow enormously as a dancer, and find what I want to stand for. Alongside dance, I am completing a BBA at EDHEC Business School, specialised in marketing.</p>
+<p data-fr="Je suis danseuse, professeure et chorégraphe, mais avant tout cela une personne. Le temps que je consacre ailleurs est fondamental : la musique, le violon, m’occuper d’enfants, lire, écrire, tricoter, photographier. J’ai aussi commencé à apprendre le danois, pour mieux comprendre la culture locale.">I am a dancer, a teacher and a choreographer, but before all that, a person. The time I give to other things is essential to me: music, the violin, looking after children, reading, writing, knitting, taking photographs. I have also started learning Danish, to better understand the culture I live in.</p>
+<div class="end"><a class="btn pri cvb" id="cvb" href="#cv"><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13M6 11l6 6 6-6M4 21h16"/></svg><span data-fr="Télécharger mon CV">Download my CV</span></a><a class="more" href="#work"><span data-fr="Voir mes projets">See my projects</span><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a><a class="more" href="#collaborate"><span data-fr="Collaborez avec moi">Collaborate with me</span><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a></div></div></div></main>
+<style>
+#p-cv{padding-top:64px}
+.cv{padding:clamp(28px,4.6svh,72px) var(--g) clamp(72px,8vw,140px);max-width:1500px}
+.cv h1{font-size:var(--h1);line-height:1;margin-top:-.14em}
+.cv section{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:0 40px;margin-top:clamp(36px,4vw,68px)}
+.cv h2{font-size:clamp(21px,1.6vw,29px)}
+.cv-l{list-style:none;margin:0;padding:0}
+.cv-l li{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:0 24px;padding:0 0 16px;font-size:clamp(16px,1.05vw,19px);line-height:1.5}
+.cv-l b,.cv-l div span{display:block}.cv-l b{font-weight:500}.cv-y{color:var(--teal);font-weight:500}
+@media(max-width:800px){.cv section{grid-template-columns:minmax(0,1fr);gap:16px}.cv-l li{grid-template-columns:minmax(0,7.4em) minmax(0,1fr);gap:0 14px}}
+</style>
+<main id="p-cv" class="page" hidden><div class="cv"><h1 data-fr="Mon CV">My CV</h1>
+<section><h2 data-fr="Formation">Training</h2><ul class="cv-l">
+<li><span class="cv-y" data-fr="Depuis 2024">Since 2024</span><div><b>Copenhagen Contemporary Dance School</b><span data-fr="Copenhague">Copenhagen</span></div></li>
+<li><span class="cv-y" data-fr="2022 à 2024">2022 to 2024</span><div><b>Choreia Arts Studio, Paris</b><span data-fr="Contemporain, jazz, comédie musicale, danse moderne">Contemporary, jazz, musicals, modern dance</span></div></li>
+<li><span class="cv-y" data-fr="2020 à 2022">2020 to 2022</span><div><b data-fr="Choreart, Bruxelles">Choreart, Brussels</b><span data-fr="Section de formation professionnelle">Professional dance training section</span></div></li>
+<li><span class="cv-y" data-fr="Depuis 2022">Since 2022</span><div><b>EDHEC Business School</b><span data-fr="BBA en ligne, spécialisé en marketing">Online BBA, specialised in marketing</span></div></li>
+</ul></section>
+<section><h2 data-fr="Stages intensifs">Intensives</h2>
+<ul class="cv-l">
+<li><span class="cv-y">2026</span><span data-fr="Henny Jurriens Dance Studio, Amsterdam">Henny Jurriens Dance Studio, Amsterdam</span></li>
+<li><span class="cv-y">2026</span><span data-fr="Julia Ehrstrand, Suède">Julia Ehrstrand, Sweden</span></li>
+<li><span class="cv-y" data-fr="2024 et 2025">2024 and 2025</span><span data-fr="Stage international de danse de Mansle, France">Stage international de danse de Mansle, France</span></li>
+<li><span class="cv-y">2023</span><span data-fr="PARTS, Bruxelles">PARTS, Brussels</span></li>
+</ul></section>
+<section><h2 data-fr="Langues">Languages</h2>
+<ul class="cv-l">
+<li><span class="cv-y" data-fr="Courant">Fluent</span><span data-fr="Français, anglais">French, English</span></li>
+<li><span class="cv-y">B1</span><span data-fr="Danois">Danish</span></li>
+<li><span class="cv-y">A2</span><span data-fr="Allemand">German</span></li>
+</ul></section>
+<section><h2 data-fr="Projets">Projects</h2><ul class="cv-l" id="cv-p"></ul></section>
+</div></main>
+<style>
+#p-work .wk-top{position:relative;height:100svh;min-height:480px;padding-top:64px;overflow:hidden;background:#0a0d1b;color:var(--cream)}
+#p-work .wk-top picture{display:block;height:100%;overflow:hidden}
+#p-work .wk-top img{object-position:50% 22%;animation:wk-in 1.5s cubic-bezier(.2,.8,.2,1) backwards}
+#p-work .wk-ti{position:absolute;left:var(--g);right:var(--g);bottom:clamp(24px,3vw,56px)}
+#p-work h1{font-size:var(--h1);animation:wk-up .9s .15s cubic-bezier(.2,.8,.2,1) backwards}
+@keyframes wk-in{from{transform:scale(1.06)}}
+@keyframes wk-up{from{opacity:0;transform:translateY(40px)}}
+
+#p-work .wk-fil{z-index:7}
+@media(max-width:420px){#p-work .wk-fil{gap:5px}#p-work .wk-fil button{font-size:13px}}
+#p-work .wk-note{margin:0;padding:6px var(--g) 0;font-size:14px;max-width:none}
+#p-work .wk-yr{font:clamp(56px,12.76vw,75px)/1 'DM Serif Display',serif;letter-spacing:-.03em;color:var(--beige);padding:clamp(54px,12vw,90px) var(--g) 14px}
+#p-work .wk-e{display:block;text-decoration:none;color:var(--blue)}
+#p-work .wk-e .wk-ph{overflow:hidden;clip-path:inset(0);transition:clip-path .55s cubic-bezier(.2,.9,.2,1)}
+#p-work .wk-tx{padding:22px var(--g) 56px}
+#p-work .wk-tx h2{font-size:clamp(26px,1.92vw,35px);line-height:1.08}
+#p-work .wk-m{margin:14px 0 0;color:var(--teal);font-weight:500}
+#p-work .wk-m i{font-style:normal;font-weight:400;color:var(--blue);display:block}
+#p-work .wk-x{margin:10px 0 0;max-width:34ch}
+#p-work .wk-l{display:inline-flex;align-items:center;gap:10px;margin-top:16px;min-height:32px;font-weight:500;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
+#p-work .wk-l .ar{transition:transform .4s var(--e)}
+#p-work .wk-e:hover .wk-l .ar{transform:translateX(5px)}
+#p-work .wk-e:focus-visible{outline-offset:-3px}
+#p-work .wk-st{display:none}
+#p-work .wk-end{display:flex;justify-content:center;padding:clamp(64px,7vw,120px) var(--g)}
+
+/* phones: the title sits in the dark space above her */
+@media(max-aspect-ratio:1/1){#p-work .wk-top img{object-position:46% 100%}#p-work .wk-ti{top:calc(64px + 7vw);bottom:auto}#p-work h1{line-height:1}}
+
+/* squarer windows: frame the dancers higher, so the title stays on the dark */
+@media(min-aspect-ratio:1/1) and (max-aspect-ratio:9/5){#p-work .wk-top img{height:128%;object-position:100% 0}}
+
+/* tablets: photo on the right half, one photo touching the next */
+@media(min-width:701px){#p-work .wk-e{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}#p-work .wk-e .wk-ph{order:1;align-self:stretch}}
+
+/* with a mouse: the list on the left, one very large photo on the right half, exactly where the project page has it */
+@media(min-width:901px) and (hover:hover){
+#p-work .wk-ix{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}
+#p-work .wk-li{order:0;min-height:100svh;padding:64px 0 30svh}
+#p-work .wk-st{display:block;order:1;position:sticky;top:0;height:100svh;overflow:hidden;background:var(--cream)}
+/* one short fade: the new photo appears over the old one, nothing moves */
+#p-work .wk-st a{position:absolute;inset:0;overflow:hidden;opacity:0;z-index:0;pointer-events:none;transition:opacity 0s .4s}
+#p-work .wk-st a.on{opacity:1;z-index:1;pointer-events:auto;transition:opacity .4s ease-out}#p-work .wk-st.cut a{transition:none}
+#p-work .wk-st .wk-ph{height:100%;overflow:hidden}#p-work .wk-st img{transform:none!important;transition:none}
+#p-work .wk-fil{gap:8px;padding:22px var(--g) 16px}
+#p-work .wk-fil button{padding:8px clamp(9px,.95vw,20px);gap:7px;font-size:clamp(14px,1.05vw,16px)}
+#p-work .wk-g{display:grid;grid-template-columns:clamp(150px,14.5vw,290px) minmax(0,1fr);padding:0 var(--g)}
+#p-work .wk-yr{position:sticky;top:calc(102px + var(--hh));align-self:start;padding:0;margin:9svh 0;font-size:clamp(44px,3.48vw,59px);line-height:.9}
+#p-work .wk-e{display:block;scroll-margin:180px 0 40px;opacity:.5;transition:opacity .35s}
+#p-work .wk-e.on,#p-work .wk-e:focus-visible{opacity:1}
+#p-work .wk-e .wk-ph{display:none}
+#p-work .wk-tx{padding:9svh 0}
+#p-work .wk-l{opacity:0;transition:opacity .35s}
+#p-work .wk-e.on .wk-l{opacity:1}
+#p-work .wk-e.wk-go:focus-visible{outline:none}#p-work .wk-e:focus-visible .wk-l{opacity:1;outline:2px solid var(--saffron);outline-offset:6px}
+#p-work .wk-g:first-child .wk-yr{margin-top:6svh}#p-work .wk-g:first-child .wk-e:first-child .wk-tx{padding-top:6svh}
+}
+#p-work .fil{position:sticky;top:var(--hh);z-index:6;padding:14px var(--g);transition:top .4s cubic-bezier(.2,.8,.2,1)}
+</style>
+<main id="p-work" class="page" hidden>
+<section class="wk-top"><picture><source media="(max-aspect-ratio:1/1)" srcset="m/k51.webp"><img src="m/k60.webp" alt="Dancers on stage, arms stretched, in coloured light"></picture><div class="wk-ti"><h1 data-fr="Projets">Projects</h1></div></section>
+<section class="wk-ix" id="wk-ix"><div class="wk-st" id="wk-st"></div><div class="wk-li"><div class="fil wk-fil" id="wk-fil" role="group"></div><p class="wk-note" id="wk-note" data-fr="Des portraits en attendant les photos des projets.">Portraits stand in until project photos arrive.</p><div id="wk-list"></div></div></section>
+<section class="wk-end"><a class="btn pri" href="#collaborate" data-fr="Collaborez avec moi">Collaborate with me</a></section>
+</main>
+<style>
+.reel{position:relative;height:100svh;min-height:420px;overflow:hidden;touch-action:pan-y;overscroll-behavior-x:contain;user-select:none;-webkit-user-select:none}
+.reel h1{position:absolute;left:var(--g);top:64px;font-size:var(--h1);line-height:1;margin-top:-.14em;padding-top:clamp(28px,4.6svh,72px)}
+.reel button[data-i]{position:absolute;top:0;left:0;border:0;padding:0;overflow:hidden;background:var(--beige);cursor:pointer;will-change:transform,width}
+.reel button[data-i]:focus-visible{outline-offset:-6px}
+.reel img{position:absolute;top:0;left:0;height:100%;max-width:none;will-change:transform;-webkit-user-drag:none}
+.rnav{position:absolute;right:calc(var(--g) - 11px);top:64px;padding-top:clamp(18px,3.8svh,58px);display:flex;align-items:center;gap:6px;font-size:17px;color:var(--blue);font-variant-numeric:tabular-nums}#rcount{min-width:3.4em;text-align:center}
+.rnav button{width:48px;height:48px;border:0;background:none;color:var(--blue);cursor:pointer;display:grid;place-items:center;transition:opacity .3s,color .3s}.rnav button:disabled{opacity:.25;cursor:default}@media(hover:hover){.rnav button:not(:disabled):hover{color:var(--red)}}
+.rnav .ar{width:26px;height:26px;transform:none!important}.rnav #rprev .ar{transform:scaleX(-1)!important}
+/* the small arrow moves along with the strip's invitation */
+#rnext .ar{animation:rgo 4.2s 1.2s ease-in-out 2}.used #rnext .ar{animation:none}@keyframes rgo{0%,45%,100%{translate:0 0}22%{translate:9px 0}}
+.reel.grab,.reel.grab button{cursor:grabbing!important}
+</style>
+<main id="p-portfolio" class="page" hidden><div class="reel" id="reel"><h1>Portfolio</h1><div class="rnav"><button id="rprev" aria-label="Previous photo"><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></button><span id="rcount"></span><button id="rnext" aria-label="Next photo"><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></button></div></div></main>
+<style>
+#p-sponsors{padding-top:64px}
+#p-sponsors .duo{min-height:max(460px,calc(82svh - 64px))}
+#p-sponsors .duo>div:last-child{justify-content:center}
+#p-sponsors .lead{text-wrap:balance}#p-sponsors .duo .end{margin-top:0;gap:14px}
+#p-sponsors .dl{gap:10px}#p-sponsors .dl .ar{width:18px;height:18px;transform:none}
+.sp-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px calc(2*var(--g));padding:clamp(40px,5vw,90px) var(--g) clamp(80px,9vw,160px)}
+.sp-2 h2{font-size:clamp(25px,2.1vw,38px);line-height:1.15;margin:0 0 clamp(20px,2vw,34px)}
+.sp-2 ul{list-style:none;margin:0;padding:0;border-bottom:1px solid #22315933}
+.sp-2 li{padding:clamp(15px,1.3vw,24px) 0;border-top:1px solid #22315933}
+.sp-2 b{display:block;font:400 clamp(19px,1.35vw,25px)/1.25 'DM Serif Display',serif;margin-bottom:4px}
+.sp-2 li span{font-size:clamp(16px,1.05vw,20px);line-height:1.5}
+@media(max-width:800px){.sp-2{grid-template-columns:minmax(0,1fr);padding-top:0}#p-sponsors .duo{min-height:0}}
+</style>
+<main id="p-sponsors" class="page" hidden><div class="duo">
+<div class="pic"><img src="m/lm.webp" loading="lazy" style="object-position:42% 30%" alt="Ombline smiling as she dances with a partner in a busy public hall, people watching behind them"></div>
+<div><h1 data-fr="Sponsors et partenaires">Sponsors and partners</h1>
+<p class="lead" data-fr="Je cherche des partenaires pour la saison 2027-2028.">I am looking for partners for the 2027-2028 season.</p>
+<p data-fr="Votre soutien m’aide à créer, à me former et à rendre la danse accessible à des publics qui n’y sont pas familiers. En échange, votre entreprise et votre équipe y participent vraiment.">Your support helps me create, train and bring dance to people who are not familiar with it. In return, your company and your team truly take part.</p>
+<div class="end"><a class="btn pri" href="#collaborate" data-kind data-fr="Devenir partenaire">Become a partner</a><a class="btn dl" id="dossier" href="https://drive.google.com/file/d/1EFtcFsBStUeCBIzH3uC068SM3kOENm5y/view" target="_blank" rel="noopener"><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13M6 11l6 6 6-6M4 21h16"/></svg><span data-fr="Télécharger le dossier (PDF)">Download the proposal (PDF, in French)</span></a></div></div></div>
+<section class="sp-2"><div><h2 data-fr="Mes besoins">What I need</h2><ul><li><b data-fr="Des studios">Studio space</b><span data-fr="Pour créer, répéter et m’entraîner.">To create, rehearse and train.</span></li><li><b data-fr="De la formation">Training</b><span data-fr="Des stages et des workshops à travers l’Europe.">Workshops and courses across Europe.</span></li><li><b data-fr="Des voyages">Travel</b><span data-fr="Pour rejoindre des projets en Europe et ailleurs.">To join projects in Europe and beyond.</span></li><li><b data-fr="Photo et vidéo">Photo and film</b><span data-fr="Des professionnels pour filmer et photographier mes projets.">Professionals to film and photograph my projects.</span></li></ul></div><div><h2 data-fr="Ce que vous recevez">What you receive</h2><ul><li><b data-fr="Des ateliers pour votre équipe">Workshops for your team</b><span data-fr="Danse et mouvement, pour le bien-être et la cohésion.">Dance and movement, for well-being and team spirit.</span></li><li><b data-fr="Des invitations">Invitations</b><span data-fr="À mes spectacles et événements.">To my shows and events.</span></li><li><b data-fr="De la visibilité">Visibility</b><span data-fr="Votre logo sur mes supports de communication.">Your logo on my communication material.</span></li><li><b data-fr="Des nouvelles">News</b><span data-fr="Une newsletter sur notre partenariat et mes projets.">A newsletter on our partnership and my projects.</span></li></ul></div></section></main>
+<main id="p-collaborate" class="page" hidden></main>
+
+<main id="project" hidden></main>
+
+<style>
+main{position:relative;z-index:1;background:var(--cream)}
+/* the last screen lies still under the page, which slides away and uncovers it */
+footer{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:end;background:#1d1a18;color:var(--cream);overflow:hidden}
+@media(min-height:600px){footer.fits{position:sticky;bottom:0}}
+footer video{position:absolute;inset:0;object-position:50% 30%}
+.fg{position:relative;display:grid;grid-template-columns:minmax(0,27vw) minmax(0,17vw);justify-content:space-between;align-items:end;padding:90px var(--g) clamp(28px,3vw,54px)}
+.fl a{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:52px;padding:.32em 0 .4em;border-bottom:1px solid #F5EBDD77;font:clamp(23px,2vw,38px)/1.15 'DM Serif Display',serif;text-decoration:none;transition:border-color .3s}
+.fl a span{transition:transform .5s var(--e)}.fl a .ar{width:.8em;height:.8em;stroke-width:1.4}.fl a:hover,.fl a:focus-visible{border-color:var(--cream)}.fl a:hover span,.fl a:focus-visible span{transform:translateX(.3em);font-style:italic}
+.fc{display:flex;flex-direction:column}.fc a:not(.btn){display:inline-flex;align-items:center;min-height:44px;width:fit-content;font-size:clamp(16px,1.1vw,20px)}.fc a:first-child{white-space:nowrap}
+.fc .btn{margin-top:20px;width:fit-content}
+.fb{position:relative;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 24px;margin:0 var(--g);padding:10px 0 14px;font-size:15px}.fb a{min-height:44px;display:flex;align-items:center}
+@media(max-width:900px){.fg{grid-template-columns:minmax(0,1fr);gap:20px;padding-top:42svh;padding-bottom:10px}.fl a{min-height:48px;font-size:22px}.fc{flex-flow:row wrap;gap:0 22px;align-items:center}.fc .btn{margin-top:6px}.fb{font-size:14px}}
+</style>
+<footer id="foot"><video id="fv" src="m/end.mp4" poster="m/end.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><div class="fg"><div class="fl" id="fl"><a href="#top"><span data-fr="Accueil">Home</span><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a><a href="#about"><span data-fr="À propos">About me</span><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a><a href="#work"><span data-fr="Projets">Projects</span><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a><a href="#collaborate"><span data-fr="Collaborez avec moi">Collaborate with me</span><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a><a href="#portfolio"><span>Portfolio</span><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a><a href="#sponsors"><span data-fr="Sponsors et partenaires">Sponsors and partners</span><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a></div>
+<div class="fc"><a href="mailto:ombline.devanssay@gmail.com">ombline.devanssay@gmail.com</a><a href="https://www.instagram.com/ombline.dv">@ombline.dv</a><a href="https://linkedin.com/in/omblinedevanssay">LinkedIn</a><a class="btn saf" href="#collaborate" data-fr="Me contacter">Contact me</a></div></div>
+<div class="fb"><span data-fr="Crédits photo : à venir">Photo credits: to come</span><a class="bt" href="#top" data-fr="Retour en haut">Back to top</a></div></footer>
+<style>
+/* ==== the shared manner of the whole site, taken from the new home page: straight frames that stay put, a colour that pours into the buttons
+   from the mouse, a red line that opens under the links, one small glide for words and arrows ==== */
+:root{--flow:cubic-bezier(.22,.8,.2,1);--h1:clamp(34px,3.5vw,64px)}html{--h1:clamp(34px,3.5vw,64px)}
+h1,h2,h3{line-height:1.06}.duo h1,.reel h1{line-height:1.06}.duo h1{margin-top:-.17em}
+.lead,.duo .lead{font:clamp(20px,1.8vw,31px)/1.32 'DM Serif Display',serif;text-wrap:balance}
+/* buttons: the mouse pours its colour into them from the very point where it comes in, and it gathers again where it leaves */
+.btn{--f:var(--red);--t:var(--cream);position:relative;isolation:isolate;overflow:hidden;justify-content:center;min-height:46px;padding:9px 24px 9px 22px;border:0;background:none;box-shadow:inset 0 0 0 1px var(--blue);color:var(--blue);font-size:16px;transition:color .35s}
+.btn.pri,.btn.red,.btn.saf{--f:var(--blue);background:var(--red);box-shadow:none;color:var(--cream)}footer .btn.saf{--f:var(--saffron);--t:var(--blue)}
+.btn::before,.fil button::before{content:'';position:absolute;z-index:-1;left:var(--x,50%);top:var(--y,50%);width:250%;aspect-ratio:1;border-radius:50%;background:var(--f);transform:translate(-50%,-50%) scale(0);transition:transform .7s var(--flow)}
+.btn:focus-visible::before{transform:translate(-50%,-50%) scale(1)}.btn:focus-visible{color:var(--t)}
+.fil button{--f:var(--beige);position:relative;isolation:isolate;overflow:hidden;border:0;box-shadow:inset 0 0 0 1px var(--blue);transition:background .35s,color .35s}
+@media(hover:hover){.btn:hover::before,.fil button:not([aria-pressed=true]):hover::before{transform:translate(-50%,-50%) scale(1)}.btn:hover{color:var(--t)}.fil button:hover{background:var(--cream)}.fil button[aria-pressed=true]:hover{background:var(--blue)}}
+/* quick clicks never select the words */
+button,.btn,#box,.reel,.fil{-webkit-user-select:none;user-select:none}
+/* links */
+.arc{position:relative;display:inline-flex;align-items:center;gap:12px;min-height:44px;text-decoration:none!important}
+.arc::after{content:'';position:absolute;left:0;right:0;top:calc(50% + .72em);height:1px;background:currentColor;transition:translate .9s var(--flow)}nav .arc::after{display:none}
+.g{position:relative;display:inline-flex;align-items:center;gap:12px;transition:translate .9s var(--flow)}.arc .g{z-index:1}
+.logo,.jump a,.lang button,#menu,.fl a{position:relative}.pn b{position:relative;display:inline-block}
+.ln{position:absolute;left:0;right:0;top:calc(50% + .72em);height:1px;background:var(--red);transform:scaleX(0);transform-origin:var(--x,0) 50%;transition:transform .5s var(--flow);pointer-events:none}a:focus-visible .ln,nav [aria-current] .ln{transform:none}
+/* the line opens under a link from the very point where the mouse comes in, and closes where it leaves */
+@media(hover:hover){a:hover .ln,.wk-e:hover .wk-l .ln{transform:none}}
+header:not(.on):not(:has(nav.open)) .ln{background:var(--cream)}.stage .ln,footer .ln{background:var(--saffron)}.fl .ln{top:auto;bottom:-1px}.pn .ln{top:auto;bottom:-4px}
+/* under the mouse a word only takes colour, and its arrow makes one small step */
+.arc,.logo,.jump a,#menu,.fl a,.pn b,.card h3{transition:color .3s}.logo{transition:color .3s,opacity .5s!important}
+.ar{width:1em;height:1em;stroke-width:1.5;transition:transform .4s var(--flow)}.btn .ar,.arc .ar{width:1em;height:1em}
+.g .up{rotate:-90deg}.g .dn{rotate:90deg}
+@media(hover:hover){.arc:hover,.on .logo:hover,.on #menu:hover,.wk-e:hover .wk-l,.pn a:hover b,.card:hover h3{color:var(--red)}header:not(.on):not(:has(nav.open)) .arc:hover{color:var(--cream)}nav:not(.open):hover a{opacity:.6;transition:opacity .35s!important}.jump:hover a{opacity:.6}nav:not(.open) a:hover,.jump a:hover{opacity:1!important}.stage .arc:hover,footer .arc:hover,.fl a:hover{color:var(--saffron)}
+a:hover>.ar,a:hover .g .ar,button:hover .g .ar,.wk-e:hover .wk-l .ar{transform:translateX(4px)}.pn a:hover b{text-decoration:none}/* the three links of the first screen step to the right *//* once they have come in, all move with one long, soft curve and no delay; the area to the left stays theirs, so a link never slips from under the mouse */
+.idle .jump a{will-change:translate;transition:translate .45s var(--flow),opacity .25s ease!important;transition-delay:0s!important}.idle .jump a .ar{transition:transform .45s var(--flow)}.jump a::before{content:'';position:absolute;inset:0 -14px 0 -22px}
+.jump a:hover{translate:14px 0!important}.fl a:hover span{transform:none;translate:none!important}}
+.pn a span{transition:translate .9s var(--flow)}.g>span{translate:none!important}
+.more,.row>a.arc,#more>a.arc{gap:12px}.fl a:hover span,.fl a:focus-visible span{font-style:normal}
+.cv-l a{text-decoration-thickness:1px}
+/* the language in use is bold, the other one is faint */
+.lang{opacity:1}.wait .lang{opacity:0}.lang button{font-size:15px!important;opacity:.55}.lang button:hover{opacity:.9}.lang [aria-pressed=true]{font-weight:700;opacity:1}
+/* the bar */
+header{padding-block:10px;transition:transform .9s var(--flow),color .5s}header::before{content:'';position:absolute;inset:0;z-index:-1;background:var(--cream);opacity:0;transition:opacity .4s}header.on{background:none}header.on:not(:has(nav.open))::before{opacity:1}
+.nohd header:not(:has(:focus-visible)){transform:translateY(-110%)}.logo{line-height:44px}nav a{padding:0;background:none!important}#p-work .fil{transition:top .9s var(--flow)}
+@media(max-width:1080px){nav{gap:10px}nav a{width:fit-content}nav .ln{top:auto;bottom:-3px}}
+/* when the bar goes away, a small Menu stays in its place and brings it back */
+#peek{position:fixed;z-index:19;top:0;right:var(--g);display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 18px 0 14px;border:0;background:var(--cream);box-shadow:inset 0 0 0 1px var(--blue);color:var(--blue);font:500 16px 'DM Sans',sans-serif;cursor:pointer;translate:0 -110%;visibility:hidden;transition:translate .5s var(--flow),visibility 0s .5s}
+#peek svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.5}
+.nohd #peek{translate:0 14px;visibility:visible;transition:translate .7s .25s var(--flow),visibility 0s .25s}
+/* only on narrow screens: on a computer the bar comes by itself when the mouse goes up to its place */
+@media(min-width:1081px){#peek{display:none}}
+@media(max-width:1080px){#peek{top:auto;bottom:0;right:14px;translate:0 110%}.nohd #peek{translate:0 -14px}.nohd #peek.off{translate:0 110%}}
+/* projects */
+#p-work .wk-l{text-decoration:none;font-weight:500}.card h3{width:fit-content;text-decoration:none!important;transition:color .4s,translate .9s var(--flow)}.card .cap p{transition:translate .9s .05s var(--flow)}
+@media(hover:hover){.card:hover h3{background:none}}
+.mos img,.mos video,.mos button:hover img{transform:none;transition:none}.mos button,.mos button:hover,#p-work .wk-e .wk-ph{clip-path:none!important}
+.duo>.pic,.coll>.pic{overflow:hidden}
+.go{position:absolute;z-index:2;left:0;bottom:0;display:flex;align-items:center;gap:14px;min-height:56px;padding:0 24px;background:var(--red);color:var(--cream);font:500 var(--t5)/1 'DM Sans',sans-serif;transform:translateY(102%);transition:transform .5s var(--flow)}.go .ar{width:1.2em;height:1.2em}
+@media(hover:hover){.card:hover .go,.wk-st a:hover .go,.wk-st:has(~.wk-li .wk-e.on:hover) a.on .go{transform:none}}.card:focus-visible .go{transform:none}@media(hover:none){.go{display:none}}
+.ph{overflow:clip!important;display:flex;align-items:flex-end}.ph .go{position:sticky}
+/* first screen, bottom right: the same words and arrow as the three links; the arrow leaves downwards and comes back in from above */
+.cue{position:absolute;z-index:2;right:var(--g);bottom:clamp(14px,1.8vw,34px);display:flex;align-items:center;gap:12px;min-height:46px;padding-left:24px;font:400 var(--t3)/1.1 'DM Serif Display',serif;text-decoration:none;text-shadow:0 0 14px #0008;transition:opacity .7s var(--flow)}
+.cue i{display:block;overflow:hidden;padding:2px 0}.cue .ar{display:block;rotate:90deg;width:.95em;height:.95em;animation:cue 2.8s 1.2s infinite}
+@keyframes cue{0%{transform:none;animation-timing-function:cubic-bezier(.6,0,.9,.5)}20%{transform:translateX(125%);animation-timing-function:step-end}20.1%{transform:translateX(-125%);animation-timing-function:cubic-bezier(.16,.8,.2,1)}55%,to{transform:none}}.wait .cue{opacity:0}
+@media(max-width:700px){.cue{bottom:calc(20px + 14vw);min-height:42px;font-size:20px}}
+/* the form */
+form input:not([type=radio]),textarea{border:0;min-height:42px;padding:6px 0 2px;outline:0}
+.f input,.f textarea{background:linear-gradient(var(--red),var(--red)) 0 100%/0 2px no-repeat,linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat!important;transition:background-size .7s var(--flow)}.f input:focus,.f textarea:focus{background-size:100% 2px,100% 1px!important}
+.k label{gap:9px}.k input{appearance:none;flex:none;width:22px;height:22px;margin:0;border:1.5px solid var(--blue);border-radius:50%;background:radial-gradient(circle,var(--red) 68%,#0000 72%) 50%/0 0 no-repeat;transition:background-size .5s var(--flow)}.k input:checked{background-size:90% 90%}
+/* the last screen */
+.fl a{border-color:currentColor;font-size:clamp(24px,2.1vw,40px)}.fc{align-items:start;gap:4px}.fc a:not(.btn){display:inline-flex}.fc .btn{margin-top:18px}@media(max-width:900px){.fl a{font-size:23px}.fc{align-items:center;gap:0 22px}.fc .btn{margin-top:6px}}
+/* what lies further down a page rises once */
+.up1>*{transition:opacity 1.2s,transform 1.4s var(--flow);transition-delay:calc(var(--k,0)*.12s)}.up1:not(.seen)>*{opacity:0;transform:translateY(36px)}
+/* the mouse of the whole site */
+.cm,.cm *{cursor:none!important}.cm input:not([type=radio]),.cm textarea{cursor:text!important}
+#cur{position:fixed;left:0;top:0;z-index:60;pointer-events:none;display:grid;place-items:center;width:12px;height:12px;padding:0;background:var(--red);color:var(--cream);opacity:0;transition:background .45s,opacity .2s;will-change:transform;view-transition-name:cur}
+#cur .ar{width:22px;height:22px;scale:0;transition:scale .45s var(--flow)}#cur.on{opacity:1}#cur.card .ar{scale:1}
+/* ==== type: six sizes and no others, each clearly apart from the next (about 96, 64, 32, 22, 18, 15 on a large screen) ==== */
+html{--t1:clamp(41px,5vw,96px);--h1:clamp(34px,3.4vw,64px);--t3:clamp(22px,1.7vw,32px);--t4:clamp(18px,1.2vw,22px);--t5:clamp(16px,.95vw,18px);--t6:15px}
+html .hero h1{font-size:var(--t1)}html .say{font-size:var(--h1)}
+html .jump a,html .stage .arc,html .stage .more,html .lead,html .duo .lead,html .cap h3,html .fl a,html .logo{font-size:var(--t3)}html .logo{font-size:clamp(20px,1.3vw,24px)}
+html .mv p,html .duo p:not(.lead){font-size:var(--t4)}
+html .btn,html .arc:not(.more),html .fc a:not(.btn),html .cap p,html form,html form input,html form textarea,html legend,html label{font-size:var(--t5)}
+@media(min-width:1081px){html nav a.arc{font-size:var(--t5);font-weight:500}}.arc:not(.more){font-weight:500}
+html .fb,html .fb .arc,html .lang{font-size:var(--t6)}
+@media(max-width:1080px){html #nav a.arc{font-size:clamp(34px,10vw,56px);font-weight:400}}
+@media(max-width:700px){html .cap h3{font-size:18px}html .cap p{font-size:var(--t6)}html .jump a{font-size:20px}html{--t1:10.4vw}}
+@media(prefers-reduced-motion:reduce){.up1:not(.seen)>*{opacity:1;transform:none}}
+</style>
+
+
+<script>
+{
+const $=i=>document.getElementById(i);
+let lang='en',strand='all';
+const T=(en,fr)=>lang==='fr'?fr:en;
+const serv=[
+['Movement direction','Direction du mouvement','Choreography and staging for music videos, stage pieces and cultural events.','Chorégraphie et mise en scène pour clips, spectacles et événements culturels.'],
+['Dancer and performer','Danseuse et interprète','Contemporary dance on stage, on film and in public spaces.','Danse contemporaine sur scène, à l’image et dans l’espace public.'],
+['Educator','Professeure','Classes and creative workshops for children, teenagers and adult beginners.','Cours et ateliers de création pour enfants, adolescents et adultes débutants.'],
+['Business consulting','Conseil','Freelance consulting in business, marketing and communication.','Conseil indépendant en business, marketing et communication.']];
+const needs=[
+['Studio space','Des studios','Places to create, rehearse and train.','Des espaces pour créer, répéter et m’entraîner.'],
+['Training','La formation','Workshops and intensives with choreographers across Europe.','Des workshops et stages avec des chorégraphes en Europe.'],
+['Travel','Les déplacements','Reaching projects, auditions and residencies.','Rejoindre les projets, auditions et résidences.'],
+['Equipment','L’équipement','Dancewear and material for daily practice.','Vêtements et matériel de danse pour la pratique quotidienne.']];
+const strands=[['all','All','Tout'],['dancer','Dancer','Danseuse'],['creator','Creator','Créatrice'],['educator','Educator','Professeure'],['business','Business','Business']];
+const P=[
+{s:'rouge-crepuscule',k:'dancer',t:'Rouge crépuscule',d:'November 2026',x:'Dance and improvisation for a music video by Hint of Venus.',b:['The project stems from an intergenerational collaboration with Elodie Kimmel: understanding one another without the need for words.','Living on a planet that is on fire and learning to face the facts. Like a shared prayer towards a world that is more balanced, attentive and gentle.'],c:[['Composition, voice','Elodie Kimmel'],['Dance, improvisation','Ombline de Vanssay'],['Bass, double bass','Jean-Michel Charbonnel'],['Drums','Cédric Affre'],['Sound recording and mixing','Myriam Eddaïra, Studio d’Ikken'],['Mastering','Dominique Blanc-Francard, Labomatic Studio'],['Video production','Alicia Hiblot'],['Produced by','Le zèbre et la cigale']],l:[['Watch the video on YouTube','https://www.youtube.com/watch?v=jRkdzM-2PdQ'],['Hint of Venus on YouTube','https://www.youtube.com/@HINTOFVENUS']]},
+{s:'stretchy-jeans',k:'creator',t:'Stretchy jeans',d:'July 2026',p:'Styggbo, Sweden',x:'An 8-minute piece for six dancers.',b:['How do different fabrics move, and what does it feel like to embody them? How can we become one: a collective fabric?','The piece also explores the idea that any two people on this planet are separated by only six others.'],c:[['Choreography','Ombline de Vanssay'],['Tutoring','Julia Ehrstrand and Johannes']]},
+{s:'bodies-in-flux',k:'dancer',t:'Bodies in flux',d:'June 2026',p:'Nikolaj Kunsthal, Copenhagen',x:'Dancer as part of the Copenhagen International Dance Festival.',b:[],c:[]},
+{s:'festival-tour',k:'dancer',t:'Copenhagen International Dance Festival',d:'Springs 2025, 2026 and 2027',p:'Schools, hospitals, care homes and public spaces in Denmark',x:'200 performances for audiences who do not always come to dance.',b:['The pure, simple joy of the elderly people we visit touches me deeply. A human connection, shared smiles and the time we offer them are enough to restore hope.','In schools, many are unacquainted with contemporary dance. The youngest let their emotions surface without any filter.','Above all, we learned how to give, and in return how to receive.'],c:[['Choreography','Gustavo Ramirez, Jon Bond, Erika Cucumazzo, Adi Salant, Lotte Sigh, Jens Schyth Brøndum, Linn Fletcher'],['Rehearsal directors','Lotte Sigh and Jon Ole Olstad']]},
+{s:'operation-piece-jaune',k:'dancer',t:'Opération pièce jaune',d:'July 2025',p:'Stage International de Mansle, France',x:'A one-week creation residency and showcase with 50 young dancers.',b:['A difficult week, with long days and high standards, from which I learned a great deal.'],c:[['Choreography','Carl Portal and Quentin Laporte']]},
+{s:'mean-girls',k:'dancer',t:'Mean Girls',d:'June 2024',p:'Paris',x:'Main role, Cady Heron, in a French adaptation of the musical.',b:['This experience allowed me to discover a remarkably comprehensive world, combining theatre, singing, dancing, staging and costume changes.'],c:[['Choreography and staging','Alexandre Gallet and Martine Curtat-Cadet']]},
+{s:'pere-noel',k:'dancer',t:'Le fabuleux anniversaire du Père Noël',d:'December 2023',p:'Comédie-Française, Paris',x:'A Christmas show for children, danced to live singing.',b:['With limited rehearsal time, we had to adapt to rapid costume changes between the dance numbers.','The goal was to spark the children’s imaginations and bring them laughter. We took immense pleasure in being on stage.'],c:[['Staging and choreography','Christelle Deleu'],['Singers','Students of NS World']]},
+{s:'espoir',k:'creator',t:'Espoir',d:'April 2023',p:'Paris',x:'A 20-minute piece about going beyond society’s norms.',b:['Danced and choreographed with seven others.'],c:[]},
+{s:'childrens-theatre',k:'educator',t:'Children’s theatre pieces',d:'July 2026',p:'École de la scène (EDLS), Brussels',x:'Two complete shows, each created in a week with 12 children.',b:['As the eldest of five, I have always been surrounded by children; taking sole charge of twelve, all day long, is a different kind of challenge.','Both projects combined singing, dancing, staging, audience interaction, sets and costumes.'],c:[['Director of EDLS','Vincent Penelle']]},
+{s:'modern-lyrical-jazz',k:'educator',t:'Modern’lyrical jazz',d:'2025 to 2026',p:'Move Dansestudie, Copenhagen',x:'Weekly classes for teenagers.',b:['What a joy to see the students’ focus, perseverance and progress week after week, and to see my choreographies danced in the studio, then on stage.'],c:[]},
+{s:'adult-beginners',k:'educator',t:'Contemporary for adult beginners',d:'2025',p:'Copenhagen',x:'Private classes for adults discovering dance.',b:['I was moved to see adults enjoy themselves dancing, even though some arrived with fears and apprehensions.'],c:[]},
+{s:'freelance-consultant',k:'business',t:'Freelance consultant',x:'Business, marketing and communication.',b:['With a four-year business degree nearing completion, I offer my services as a freelance consultant in business, marketing and communication.'],c:[['Internship','The Dancing Business']]}];
+/* ---- the stories, in Ombline's own words (business plan and site notes). b: beside the photo. q: one line set large. r: the rest ---- */
+const STORY={
+'festival-tour':{b:[
+['The pure, simple joy of the elderly people we visit touches me deeply. There is no need for sophisticated choreography: a human connection, shared smiles and the time we offer them are enough to restore hope.','La joie pure et simple des personnes âgées visitées me touche profondément. Nul besoin de chorégraphie sophistiquée : un regard humain, des sourires partagés et le temps que nous leur offrons suffisent pour redonner de l’espoir.']],
+q:['Above all, I learned to give, to be generous through my movement and my gaze, and then to receive in return.','Avant tout, j’ai appris à donner, à être généreuse par mon mouvement et mes regards, puis à recevoir en retour.'],
+r:[['In schools, we meet children, teenagers and young adults who sometimes know dance, but often do not know what “contemporary dance” is. What an enriching experience to see their different reactions: laughter, surprise, astonishment, discovery, wonder! The youngest, above all, let their emotions surface without any filter. They embody a magnificent form of authenticity.','Dans les écoles, nous rencontrons des enfants, des adolescents et des jeunes adultes qui parfois connaissent la danse, mais qui souvent ne savent pas ce qu’est la « danse contemporaine ». Quelle expérience enrichissante de voir les réactions différentes : rires, surprise, étonnement, découverte, émerveillement ! Les plus jeunes, surtout, laissent leurs émotions surgir sans filtre. Ils incarnent une magnifique forme d’authenticité.'],
+['At a hospital in Copenhagen, patients are sometimes moved to tears by our simple gestures, which perhaps say to them: “here is a glimmer of hope”, “you deserve the best”, “this is a free gift of our time and our joy”, “you are not alone”.','À l’hôpital de Copenhague, les malades se laissent parfois toucher jusqu’aux larmes par nos gestes simples, qui peut-être signifient pour eux : « voici une lueur d’espoir », « vous méritez le meilleur », « voici le cadeau gratuit de notre temps et de notre joie », « vous n’êtes pas seul(e) ».'],
+['On the street and in other public spaces, people stop, surprised to see a group of young people begin to dance, sometimes even without music when the city does not allow it. They continue on their way, or choose to pause their lives for twenty minutes and take the time to feel.','Dans la rue ou dans d’autres espaces publics, les gens s’arrêtent, étonnés de voir un groupe de jeunes se mettre à danser, parfois même sans musique lorsque la ville ne le permet pas. Ils passent leur chemin, ou choisissent de mettre leur vie en pause pendant vingt minutes pour prendre le temps de ressentir.'],
+['In a rehabilitation centre, one woman, after watching us dance for half an hour, begins to dance herself, with a joy that is truly moving.','Dans un centre de réhabilitation, une femme, après nous avoir regardés danser pendant une demi-heure, se met elle-même à danser avec une joie touchante.'],
+['These performances taught me a great deal. We had to adapt to different audiences, spaces and environments, and sometimes learn a new part or change our positions in just ten minutes.','Ces représentations m’ont énormément appris. Nous avons dû nous adapter à différents publics, espaces et environnements, et parfois apprendre une nouvelle partie ou modifier des placements en dix minutes.']]},
+'rouge-crepuscule':{b:[
+['The project stems from an intergenerational collaboration with Elodie Kimmel. Understanding one another without the need for words.','Ce projet naît d’une collaboration intergénérationnelle avec Elodie Kimmel. Se comprendre sans avoir besoin de mots.'],
+['Living on a planet that is on fire, and learning to face the facts. Like a shared prayer towards a world that is more balanced, more attentive, more gentle.','Vivre sur une planète en feu, et apprendre à faire face aux faits. Comme une prière commune vers un monde plus équilibré, plus à l’écoute, plus doux.'],
+['“Rouge crépuscule”, by the band Hint of Venus, of which Elodie is a member, was born from these ideas, and the music video brings them to life.','« Rouge crépuscule », du groupe Hint of Venus dont Elodie fait partie, naît de ces idées, et le clip les illustre.']]},
+'stretchy-jeans':{b:[
+['How do different fabrics move, and what does it feel like to embody them? What sensations do a fluttering curtain, a heavy jacket or a soft shirt evoke against the skin? How can we become one: a collective fabric?','Comment les différents tissus bougent-ils et que ressent-on en les incarnant ? Quelles sensations procurent sur la peau un rideau flottant, une veste lourde ou une chemise douce ? Comment pouvons-nous ne faire qu’un et devenir une étoffe collective ?']],
+q:['“Every individual on this planet is separated from any other person by only six people.”','« Chaque individu sur cette planète n’est séparé de n’importe quelle autre personne que par six personnes. »'],
+r:[['Do you realise how interconnected we all are? How might we embody this fascinating theory? With the movement of fabrics, it was the guiding thread of my approach.','Réalisez-vous à quel point nous sommes tous interconnectés ? Comment incarner cette théorie fascinante ? Avec le mouvement des tissus, c’est le fil conducteur de ma démarche.'],
+['At the end of June, after 15 hours on a bus from Copenhagen, I arrive in Styggbo, a village in the middle of Sweden. Who would have thought that here, 12 dancers spend their days... dancing! Surrounded by forest, phones switched off at the bottom of our bags, everything carries us into creation. Most of us do not know each other, but soon we will already feel like a small family.','Fin juin, après 15 heures de bus depuis Copenhague, j’arrive à Styggbo, un village au milieu de la Suède. Qui aurait cru qu’ici, 12 danseurs passent leur journée à… danser ! Entourés de forêt, le téléphone bien éteint au fond du sac, tout nous porte dans la création. Nous ne nous connaissons pas pour la plupart, mais bientôt on se considérera déjà comme une petite famille.'],
+['There I seized an incredible opportunity: a week to explore, experiment and create, for the first time, for professional and pre-professional dancers. Julia Ehrstrand and her two assistants, Johannes and Rannva, supported me throughout, guiding and encouraging my ideas.','J’y ai saisi une opportunité incroyable : disposer d’une semaine pour explorer, expérimenter et créer, pour la première fois, pour des danseurs professionnels et préprofessionnels. Julia Ehrstrand et ses deux assistants, Johannes et Rannva, m’ont accompagnée tout au long du processus, guidant et encourageant mes idées.'],
+['In five days, with one hour a day, a piece is born, and behind it a new web of ideas and a renewed desire to create. We dance on a magnificent outdoor stage in front of a few locals, happy to enjoy an hour outside of time.','En cinq jours, avec une heure par jour, une pièce naît, et derrière celle-ci une nouvelle toile d’idées ainsi qu’un attrait renouvelé pour la création. On danse sur une magnifique scène extérieure devant quelques locaux, heureux de profiter d’une heure hors du temps.']]},
+'operation-piece-jaune':{b:[
+['A difficult week, with very long days and high standards, but one from which I learned a great deal.','Une semaine difficile, avec de très longues journées et de hautes exigences, mais dont j’ai beaucoup appris.'],
+['50 dancers and one week to put together an hour-long piece of high quality. A real challenge, met together, and a way to contribute to a good cause.','50 danseurs et une semaine pour monter une pièce d’une heure de haute qualité. Un défi de taille relevé, et qui a permis de participer à une belle cause.']]},
+'mean-girls':{b:[
+['I did not expect to enjoy taking part in a musical so much! This experience allowed me to discover a remarkably comprehensive world, combining text, singing, dancing, staging and costume changes. It was an opportunity to explore various facets of the performing arts.','Je ne m’attendais pas à prendre autant de plaisir à participer à une comédie musicale ! Cette expérience m’a permis de découvrir un univers particulièrement complet, mêlant apprentissage des textes, chant, danse, mise en scène et changements de costumes. C’était une occasion d’explorer différentes facettes du spectacle vivant.'],
+['Among the most striking moments, singing in front of my family for the first time truly pushed me beyond my limits. I came out of it wanting even more to create and to be on stage.','Parmi les moments les plus marquants, chanter devant ma famille pour la première fois a été un véritable dépassement de soi. J’en suis ressortie avec encore plus d’envie de créer et de monter sur scène.']]},
+'pere-noel':{b:[
+['This opportunity truly transported us back to our childhood. We were fortunate to collaborate with the students of the NS World musical theatre school, who sang live as we danced.','Cette opportunité nous a véritablement replongés en enfance. Nous avons eu la chance de collaborer avec les élèves de l’école de comédie musicale NS World, qui chantaient en direct pendant que nous dansions.'],
+['With limited rehearsal time, we had to adapt to rapid costume changes between the dance numbers. We also had the privilege of dancing on the legendary stage of the Comédie-Française.','Avec peu de temps de répétition, nous avons dû nous adapter à des changements de costumes rapides entre les chorégraphies qui s’enchaînaient. Nous avons aussi eu le privilège de danser sur la scène mythique de la Comédie-Française.'],
+['Beyond the technical aspects, the goal was to spark the children’s imaginations and make them laugh. We had to stay expressive, smiling and fully engaged from beginning to end, and we ourselves took immense pleasure in being on stage.','Au-delà de l’aspect technique, ce spectacle avait pour but de faire rêver et rire les enfants. Nous devions rester expressifs, souriants et engagés du début à la fin, et avons nous-mêmes pris un immense plaisir sur scène.']]},
+'childrens-theatre':{b:[
+['As the eldest of five, I have always been surrounded by children, but taking sole charge of twelve, all day long, is a different kind of challenge. The first week was tough, but it resulted in a wonderful show, a genuine story, a bit zany but well built.','Aînée de cinq enfants, j’ai toujours été entourée d’enfants, mais m’occuper seule de douze enfants toute la journée, c’est un autre défi. La première semaine a été dure, mais il en résulte un magnifique spectacle, une vraie histoire, un peu farfelue mais construite.']],
+q:['Without the children’s boundless imaginations, Michael Jackson would never have landed on the moon after falling through an intergalactic doorway.','Sans l’imagination débordante des enfants, jamais Michael Jackson n’aurait atterri sur la lune en tombant d’une porte intergalactique.'],
+r:[['Nor would three children and their goat have found him there to sing along with him.','Et jamais trois enfants et leur chèvre ne l’y auraient retrouvé et n’auraient chanté avec lui.'],
+['The week left me tired, but grateful for the chance to repeat the experience. Drawing on what I learned, I ask questions, take notes and reflect, before diving into the world of Asterix and Obelix with a new group of children.','Une semaine qui me laisse fatiguée, mais reconnaissante pour l’opportunité de reproduire l’expérience. Forte de cette première expérience, je questionne, je note, je réfléchis, avant de me lancer avec un nouveau groupe d’enfants dans l’univers d’Astérix et Obélix.'],
+['For both creations, I combined theatre, singing, dancing, staging, audience interaction, sets and costumes. Twice, we built a complete show. It is truly impressive to see the children’s talents and what they are capable of in such a short time, and with so little hesitation!','Pour les deux créations, j’ai associé théâtre, chant, danse, mise en scène, interactions avec le public, décors et costumes. Nous avons à deux reprises construit un spectacle complet. Il est vraiment impressionnant de voir les talents des enfants et ce dont ils sont capables en si peu de temps et avec si peu d’hésitation !'],
+['Musical theatre was a large part of my training for two years. I would like to keep exploring the bridges between dance, music, theatre and other art forms, as musicals do so well.','La comédie musicale a été une grande partie de ma formation pendant deux ans. Je souhaiterais continuer à explorer les différents ponts possibles entre danse, musique, théâtre et d’autres formes d’art, comme elle le fait si bien.']]},
+'modern-lyrical-jazz':{b:[
+['What a joy to see, week after week, the students’ focus, their perseverance and their progress. And what luck to see my choreographies danced by them in the studio, then on stage!','Quelle joie de voir, au fur et à mesure des semaines, la concentration des élèves, leur persévérance et leurs progrès. Quelle chance de voir aussi mes chorégraphies dansées par elles dans le studio, puis sur scène !']],
+q:['“We urgently need a modern/lyrical jazz teacher for the teenagers. If you speak English, that’s enough!”','« On cherche d’urgence un professeur de modern/lyrical jazz pour les adolescents. Si tu parles anglais, ça suffit ! »'],
+r:[['“I would really like to start teaching, but for now I don’t have much experience.”','« Je voudrais vraiment commencer à enseigner, mais pour l’instant, je n’ai pas vraiment d’expérience. »'],
+['Move Dansestudie is searching for teachers for the children, so I contact the school. But my Danish is not quite there yet. The following week, the director calls me back: this time, it is for the teenagers.','Move Dansestudie recherche des professeurs pour les enfants, je contacte donc l’école. Mais mon danois n’est pas encore très au point. La semaine suivante, le directeur me recontacte : cette fois, c’est pour les adolescents.'],
+['We meet that same evening, and the next day I teach my first official class.','Le soir même, nous nous rencontrons, et le lendemain, je donne mon premier cours officiel.']]},
+'adult-beginners':{b:[
+['One day, I decided to join a tutoring app to find teaching opportunities. To my great surprise, the people who contacted me were all adult beginners.','Un jour, j’ai décidé de m’inscrire sur une application de cours particuliers pour trouver des opportunités d’enseignement. À ma grande surprise, les personnes qui me contactent sont toutes des adultes débutants.'],
+['I was very moved to see adults have fun dancing, and even learning technical exercises, when some had started out with fears and apprehensions.','J’ai été très émue de voir des adultes s’amuser en dansant, et même en apprenant des exercices techniques, alors que certains partaient avec des peurs et des appréhensions.']],
+q:['“I had such a really great time today. I didn’t know how much I missed in my life a class like that.”','« J’ai passé un moment vraiment formidable aujourd’hui. Je ne savais pas à quel point un cours comme celui-ci me manquait dans ma vie. »'],w:['One of my adult students','L’une de mes élèves adultes'],
+r:[['Dancing in front of an audience myself remains my first ambition. But these experiences confirm that teaching moves me just as much, and that it is another way for me to share what dance lets me live.','Danser moi-même devant un public reste ma première ambition. Cependant, ces expériences me confirment qu’enseigner me fait autant vibrer, et constitue pour moi un autre moyen de partager ce que me permet de vivre la danse.'],
+['Teaching will definitely be a large part of my career.','Enseigner sera définitivement une grande partie de ma carrière.']]},
+'freelance-consultant':{b:[
+['With a four-year business degree nearing completion, I offer my services as a freelance consultant in business, marketing and communication.','Bientôt titulaire d’un BBA (Bac +4), je propose mes services en tant que consultante indépendante en business, marketing et communication.']],
+q:['It is not a plan B, but a second plan A.','Ce n’est pas un plan B, mais un plan A bis.'],
+r:[['In dance school, we are taught technique, placement, discipline, teamwork, how to improvise and other essential skills. But we are taught too little about how to build our own image, approach sponsors or partners, present a project, sell it, build a budget or talk to companies.','En école de danse, on nous apprend la technique, le placement, la discipline, le travail d’équipe, comment improviser et encore d’autres compétences essentielles. Mais on nous apprend trop peu comment construire notre propre image, prospecter auprès de sponsors ou de partenaires, présenter un projet, le vendre, construire un budget ou parler à des entreprises.'],
+['When I talk to the freelance dancers around me, they all tell me the same thing: a huge part of our daily life is made of these tasks, and nobody taught us how to do them. With my business school experience, I am convinced they will be more fluid and more natural for me.','En commençant à parler à de nombreux danseurs freelances autour de moi, tous me disent la même chose : une énorme partie de notre quotidien se constitue de ces actions, et personne ne nous a appris à les faire. Avec mon expérience en école de commerce, je suis persuadée que ces tâches seront pour moi plus fluides et plus naturelles.']]}};
+/* ---- French for the project pages: Ombline's own sentences wherever she wrote them ---- */
+const FR={
+'Children’s theatre pieces':'Pièces de théâtre pour enfants','Contemporary for adult beginners':'Contemporain pour adultes débutants','Freelance consultant':'Consultante indépendante',
+'Dance and improvisation for a music video by Hint of Venus.':'Danse et improvisation pour un clip de Hint of Venus.',
+'The project stems from an intergenerational collaboration with Elodie Kimmel: understanding one another without the need for words.':'Ce projet naît d’une collaboration intergénérationnelle avec Elodie Kimmel : se comprendre sans avoir besoin de mots.',
+'Living on a planet that is on fire and learning to face the facts. Like a shared prayer towards a world that is more balanced, attentive and gentle.':'Vivre sur une planète en feu, et apprendre à faire face aux faits. Comme une prière commune vers un monde plus équilibré, plus à l’écoute, plus doux.',
+'Composition, voice':'Composition, voix','Dance, improvisation':'Danse, improvisation','Bass, double bass':'Basse, contrebasse','Drums':'Batterie','Sound recording and mixing':'Prise de son et mixage','Mastering':'Mastering','Video production':'Réalisation vidéo','Produced by':'Produit par',
+'Hint of Venus on YouTube':'Hint of Venus sur YouTube',
+'Styggbo, Sweden':'Styggbo, Suède','An 8-minute piece for six dancers.':'Une pièce de 8 minutes pour six danseurs.',
+'How do different fabrics move, and what does it feel like to embody them? How can we become one: a collective fabric?':'Comment les différents tissus bougent-ils et que ressent-on en les incarnant ? Comment ne faire qu’un et devenir une étoffe collective ?',
+'The piece also explores the idea that any two people on this planet are separated by only six others.':'La pièce explore aussi l’idée que chaque individu sur cette planète n’est séparé de n’importe quel autre que par six personnes.',
+'Choreography':'Chorégraphie','Tutoring':'Accompagnement','Julia Ehrstrand and Johannes':'Julia Ehrstrand et Johannes',
+'Nikolaj Kunsthal, Copenhagen':'Nikolaj Kunsthal, Copenhague','Dancer as part of the Copenhagen International Dance Festival.':'Danseuse dans le cadre du Copenhagen International Dance Festival.',
+'Schools, hospitals, care homes and public spaces in Denmark':'Écoles, hôpitaux, maisons de retraite et espaces publics au Danemark',
+'200 performances for audiences who do not always come to dance.':'200 représentations pour des publics qui ne viennent pas toujours à la danse.',
+'The pure, simple joy of the elderly people we visit touches me deeply. A human connection, shared smiles and the time we offer them are enough to restore hope.':'La joie pure et simple des personnes âgées visitées me touche profondément. Un regard humain, des sourires partagés et le temps que nous leur offrons suffisent pour redonner de l’espoir.',
+'In schools, many are unacquainted with contemporary dance. The youngest let their emotions surface without any filter.':'Dans les écoles, beaucoup ne savent pas ce qu’est la danse contemporaine. Les plus jeunes laissent leurs émotions surgir sans filtre.',
+'Above all, we learned how to give, and in return how to receive.':'Avant tout, nous avons appris à donner, puis à recevoir en retour.',
+'Rehearsal directors':'Répétiteurs','Lotte Sigh and Jon Ole Olstad':'Lotte Sigh et Jon Ole Olstad',
+'A one-week creation residency and showcase with 50 young dancers.':'Une semaine de résidence de création et une représentation avec 50 jeunes danseurs.',
+'A difficult week, with long days and high standards, from which I learned a great deal.':'Une semaine difficile, avec de longues journées et beaucoup d’exigence, dont j’ai énormément appris.',
+'Carl Portal and Quentin Laporte':'Carl Portal et Quentin Laporte',
+'Main role, Cady Heron, in a French adaptation of the musical.':'Rôle principal, Cady Heron, dans une adaptation française de la comédie musicale.',
+'This experience allowed me to discover a remarkably comprehensive world, combining theatre, singing, dancing, staging and costume changes.':'Cette expérience m’a permis de découvrir un univers particulièrement complet, mêlant théâtre, chant, danse, mise en scène et changements de costumes.',
+'Choreography and staging':'Chorégraphie et mise en scène','Alexandre Gallet and Martine Curtat-Cadet':'Alexandre Gallet et Martine Curtat-Cadet',
+'A Christmas show for children, danced to live singing.':'Un spectacle de Noël pour enfants, dansé sur des chants en direct.',
+'With limited rehearsal time, we had to adapt to rapid costume changes between the dance numbers.':'Avec peu de temps de répétition, nous avons dû nous adapter à des changements de costumes rapides entre les chorégraphies.',
+'The goal was to spark the children’s imaginations and bring them laughter. We took immense pleasure in being on stage.':'Ce spectacle avait pour but de faire rêver et rire les enfants. Nous avons pris un immense plaisir sur scène.',
+'Staging and choreography':'Mise en scène et chorégraphie','Singers':'Chant','Students of NS World':'Élèves de NS World',
+'A 20-minute piece about going beyond society’s norms.':'Une pièce de 20 minutes sur le dépassement des normes de la société.','Danced and choreographed with seven others.':'Dansée et chorégraphiée avec sept autres danseuses.',
+'École de la scène (EDLS), Brussels':'École de la scène (EDLS), Bruxelles','Two complete shows, each created in a week with 12 children.':'Deux spectacles complets, créés chacun en une semaine avec 12 enfants.',
+'As the eldest of five, I have always been surrounded by children; taking sole charge of twelve, all day long, is a different kind of challenge.':'Aînée de cinq enfants, j’ai toujours été entourée d’enfants, mais m’occuper seule de douze enfants toute la journée, c’est un autre défi.',
+'Both projects combined singing, dancing, staging, audience interaction, sets and costumes.':'Les deux créations associent chant, danse, mise en scène, interactions avec le public, décors et costumes.',
+'Director of EDLS':'Directeur de l’EDLS',
+'Move Dansestudie, Copenhagen':'Move Dansestudie, Copenhague','Weekly classes for teenagers.':'Des cours hebdomadaires pour adolescentes.',
+'What a joy to see the students’ focus, perseverance and progress week after week, and to see my choreographies danced in the studio, then on stage.':'Quelle joie de voir la concentration, la persévérance et les progrès des élèves semaine après semaine, et de voir mes chorégraphies dansées en studio, puis sur scène.',
+'Copenhagen':'Copenhague','Private classes for adults discovering dance.':'Des cours particuliers pour des adultes qui découvrent la danse.',
+'I was moved to see adults enjoy themselves dancing, even though some arrived with fears and apprehensions.':'J’ai été touchée de voir des adultes prendre plaisir à danser, alors que certains arrivaient avec des peurs et des appréhensions.',
+'Business, marketing and communication.':'Business, marketing et communication.',
+'With a four-year business degree nearing completion, I offer my services as a freelance consultant in business, marketing and communication.':'Bientôt titulaire d’un BBA (Bac +4), je propose mes services en tant que consultante indépendante en business, marketing et communication.',
+'Internship':'Stage',
+/* what screen readers say */
+'Projects':'Projets','How I can help':'Ce que je propose','Photo':'Photo','Open photo':'Ouvrir la photo','Previous photo':'Photo précédente','Next photo':'Photo suivante',
+'Dancers on stage, arms stretched, in coloured light':'Des danseuses sur scène, bras tendus, dans une lumière colorée',
+'Ombline in a bright studio, one arm raised, looking over her shoulder':'Ombline dans un studio lumineux, un bras levé, le regard par-dessus l’épaule',
+'Ombline on stage in red light, both arms raised':'Ombline sur scène dans une lumière rouge, les deux bras levés',
+'Ombline reaching both hands towards the camera':'Ombline tend les deux mains vers l’appareil photo',
+'Ombline smiling as she dances with a partner in a busy public hall, people watching behind them':'Ombline sourit en dansant avec une partenaire dans un hall public animé, sous le regard des passants',
+'Ombline improvising in a studio, in red trousers':'Ombline improvise dans un studio, en pantalon rouge'};
+const fr=s=>(FR[s]??s).replace(/ ([:?!;])/g,'\u00a0$1'),X=s=>T(s,fr(s));
+
+// Real photos of the project come first; the others are portraits standing in until Ombline sends project photos.
+const PIC={'festival-tour':['k66','k59','k60','g126','o99','g178','u189','k51','r4308','r4378'],'stretchy-jeans':['j1','j2'],'rouge-crepuscule':['p1737'],'bodies-in-flux':['p0642'],'operation-piece-jaune':['p1594'],'mean-girls':['p1590'],'pere-noel':['s031'],'espoir':['p1052'],'childrens-theatre':['p0113'],'modern-lyrical-jazz':['s002'],'adult-beginners':['p1672'],'freelance-consultant':['p0994']};
+P.sort((a,b)=>(b.s in{'festival-tour':1})-(a.s in{'festival-tour':1}));
+P.forEach(p=>{p.pic=PIC[p.s];p.real=/festival|jeans/.test(p.s)});
+const src=n=>`m/${n}.webp`,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const $$=(q,r=document)=>[...r.querySelectorAll(q)],clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
+const marked=$$('[data-fr]');marked.forEach(e=>e.dataset.en=e.textContent);
+
+const ARR='<svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg>';
+/* ==== the shared manner of the site, in code: dressing of buttons and links, the glide of the page, the poses, the mouse ==== */
+const UI=(()=>{
+ const LN='<i class="ln"></i>',arr=d=>ARR.replace('"ar"',`"ar ${d}"`);
+ const wrap=(e,dir)=>{if(e.querySelector('.g'))return;const s=e.querySelector('svg'),g=document.createElement('span');g.className='g';g.append(...e.childNodes);e.append(g);if(dir&&!s)g.insertAdjacentHTML('beforeend',arr(dir))};
+ const dress=(r=document)=>{
+  $$('.btn',r).forEach(e=>wrap(e,e.closest('#box')?'':'rt'));
+  $$('nav a,.more,.row>a:not(.btn),#more>a:not(.btn),.fc>a:not(.btn),.bt,.pn .mid,.wk-l',r).forEach(e=>{e.classList.add('arc');wrap(e,e.matches('nav a,.fc a')?'':e.matches('.bt')?'up':'rt');const g=e.querySelector('.g');if(!g.querySelector('.ln'))g.insertAdjacentHTML('beforeend',LN)});
+  $$('.fl a,.pn a:not(.mid) b',r).forEach(e=>{if(!e.querySelector('.ln'))e.insertAdjacentHTML('beforeend',LN)});
+  gather()};
+
+ /* inside its frame a photo drifts a little slower than the page; a project photo comes closer under the mouse and runs through its poses */
+ let shapes=[];
+ const gather=()=>shapes=[...$$('.sh'),...$$('.duo>.pic').filter(e=>!e.closest('#p-about'))].map(e=>({e,im:$$('img',e),big:e.matches('.sh'),i:0,t:0,o:{p:0,v:0},hot:false,last:''}));
+ const drifting=(dt,now)=>{const H=innerHeight;for(const s of shapes){const r=s.e.getBoundingClientRect();if(!r.height||r.bottom<-120||r.top>H+120)continue;
+  spring(s.o,s.hot?1:0,26,10.2,dt);const mid=clamp((r.top+r.height/2-H/2)/H,-1,1),n=s.im.length,big=s.big&&shown.v==='home';
+  if(n>1){const i=s.hot?Math.floor((now-s.t)/550+1)%n:0;if(i!==s.i){s.i=i;s.im.forEach((e,j)=>j&&e.classList.toggle('on',j===i))}}
+  const t=calm?'none':`translate3d(0,${(mid*(big?-.035:-.018)*r.height).toFixed(1)}px,0) scale(${((big?1.075:1.04)+s.o.p*.03).toFixed(4)})`;if(t!==s.last){s.last=t;s.im.forEach(e=>e.style.transform=t)}}};
+
+ /* the page glides to rest after each turn of the wheel; nothing stops it */
+ let y=0,goal=0,yv=0,glide=0,soft=.17;
+ const to=(v,s=.55)=>{if(calm){scrollTo(0,v);return}if(!glide){y=scrollY;yv=0}goal=clamp(v,0,document.documentElement.scrollHeight-innerHeight);soft=s;glide=1},stop=()=>{glide=0;yv=0};
+ addEventListener('wheel',e=>{if(calm||e.ctrlKey||e.shiftKey||e.defaultPrevented||Math.abs(e.deltaX)>Math.abs(e.deltaY)||$('nav').classList.contains('open')||$('box').open)return;e.preventDefault();to((glide?goal:scrollY)+e.deltaY*(e.deltaMode===1?32:e.deltaMode===2?innerHeight:1),.17)},{passive:false});
+ for(const t of['pointerdown','touchstart','keydown'])addEventListener(t,e=>{if(t==='keydown'&&!/^(Arrow|Page|Home|End| )/.test(e.key))return;stop()},{passive:true,capture:true});
+ const step=dt=>{if(!glide)return;const w=2/soft,x=w*dt,ex=1/(1+x+.48*x*x+.235*x**3),c=y-goal,t=(yv+w*c)*dt;yv=(yv-w*t)*ex;y=goal+(c+t)*ex;if(Math.abs(y-goal)<.3&&Math.abs(yv)<4){y=goal;stop()}scrollTo({top:y,behavior:'instant'})};
+
+ /* ---- the mouse: a dot that takes its colour from the scene, an arrow over a project ---- */
+ const fine=matchMedia('(hover:hover) and (pointer:fine)').matches,cur=$('cur'),mouse={x:-999,y:-999},C={w:{p:12,v:0},h:{p:12,v:0},b:{p:0,v:0},vx:0,vy:0,tx:0,ty:0,press:1};let mode='',hit=null,mx=0,my=0;cur.innerHTML=ARR;
+ const TINT=[['#box','--red'],['footer .btn','--saffron'],['.btn.pri,.btn.red','--blue'],['.fil [aria-pressed=true]','--saffron'],['#load,.hero,.wk-top,header:not(.on)','--cream'],['.go','--cream'],['.card .ph,.wk-st a','--saffron'],['#o-creator .im','--cream'],['#o-educator .im','--pink'],['.coll .pic','--blue'],['#o-dancer .im,.pic,.mos,.gal,.yt,.stage,footer,.reel button[data-i]','--saffron']];
+ const under=()=>{if(!fine)return;const x=mouse.x,y=mouse.y,e=x<0?null:document.elementFromPoint(x,y),c=e?.closest('.card,.wk-st a'),photo=e?.closest('.reel button[data-i],.mos button'),a=c?null:e?.closest('a'),k=photo?null:e?.closest('button,label:has([type=radio])'),f=e?.closest('input:not([type=radio]),textarea,iframe');
+  hit=a||k||null;
+  mode=!e||f?'':c?'free':hit?.matches('.btn,.fil button')?'pour':hit?.matches('label')?'pick':hit?'line':'free';cur.classList.toggle('on',!!mode);cur.classList.toggle('card',mode==='card');
+  if(e)cur.style.background=`var(${TINT.find(t=>e.closest(t[0]))?.[1]||'--red'})`;shapes.forEach(s=>{const h=!!c&&!calm&&c.contains(s.e);if(h&&!s.hot)s.t=performance.now();s.hot=h})};
+ const spring=(o,t,k,c,dt)=>{o.v+=((t-o.p)*k-o.v*c)*dt;o.p+=o.v*dt};
+ const move=(dt,now)=>{if(!fine||mouse.x<0)return;const fast=1-Math.exp(-dt*14);C.vx+=((mouse.x-mx)/dt-C.vx)*fast;C.vy+=((mouse.y-my)/dt-C.vy)*fast;mx=mouse.x;my=mouse.y;
+  let w=12,h=12;if(mode==='card')w=h=46;else if(mode==='pour')w=h=0;else if(mode==='pick'){const i=hit.querySelector('input'),q=i.getBoundingClientRect();w=h=i.checked?18:11;C.tx=q.left+q.width/2;C.ty=q.top+q.height/2}else if(mode==='line')w=h=6;
+  const k=calm?[9000,190]:mode==='free'?[620,48]:[330,33];spring(C.w,w,...k,dt);spring(C.h,h,...k,dt);spring(C.b,mode==='pick'?1:0,...k,dt);
+  const W=Math.max(0,C.w.p),H=Math.max(0,C.h.p),round=Math.max(0,Math.min(W,H)/Math.max(W,H,1)*1.7-.7)||0,b=clamp(C.b.p),sp=calm?0:Math.min(.95,Math.hypot(C.vx,C.vy)/2300)*(1-b)*(mode==='card'?.25:1)*round,x=mouse.x+(C.tx-mouse.x)*b,y=mouse.y+(C.ty-mouse.y)*b,an=sp>.01?Math.atan2(C.vy,C.vx):0;
+  Object.assign(cur.style,{width:W.toFixed(1)+'px',height:H.toFixed(1)+'px',borderRadius:(Math.min(W,H)/2).toFixed(1)+'px',transform:`translate(${x.toFixed(1)}px,${y.toFixed(1)}px) translate(-50%,-50%) rotate(${an.toFixed(3)}rad) scale(${((1+sp*1.5)*C.press).toFixed(3)},${((1-sp*.45)*C.press).toFixed(3)})`});cur.firstChild.style.rotate=-an+'rad'};
+ addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;mouse.x=e.clientX;mouse.y=e.clientY;if(fine&&!C.go){C.go=1;mx=mouse.x;my=mouse.y;document.documentElement.classList.add('cm')}under()},{passive:true});
+ addEventListener('scroll',under,{passive:true});document.documentElement.addEventListener('pointerleave',()=>{mouse.x=mouse.y=-999;under()});
+ addEventListener('pointerdown',()=>C.press=.75);addEventListener('pointerup',()=>{C.press=1;setTimeout(under,60)});
+ /* the full-screen photo lies above everything, so the mouse goes up there with it */
+ const box=$('box');new MutationObserver(()=>{(box.open?box:document.body).append(cur);under()}).observe(box,{attributes:true,attributeFilter:['open']});
+
+ for(const x of['pointerover','pointerout'])document.addEventListener(x,e=>{const b=e.target.closest?.('.btn,.fil button,a:not(.card)');if(!b||b.contains(e.relatedTarget))return;const q=(b.querySelector('.ln')?.parentNode||b).getBoundingClientRect();b.style.setProperty('--x',clamp(e.clientX-q.left,0,q.width)+'px');b.style.setProperty('--y',e.clientY-q.top+'px')});
+ let prev=performance.now();const frame=now=>{const dt=Math.min(.033,Math.max(.001,(now-prev)/1000));prev=now;step(dt);drifting(dt,now);move(dt,now);requestAnimationFrame(frame)};requestAnimationFrame(frame);
+ const rise=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');rise.unobserve(e.target)}}),{threshold:.12});
+ const lift=m=>$$('.tale>div,.tale>blockquote,.cred,.sp-2 ul,.wk-end',m).forEach(e=>{if(!e.classList.contains('up1')){e.classList.add('up1');[...e.children].forEach((c,i)=>c.style.setProperty('--k',Math.min(i,4)))}if(!e.classList.contains('seen'))rise.observe(e)});
+ return{dress,to,stop,lift,under}})();
+
+/* ---- texts, filters, cards ---- */
+const COLR={"i7908":"cc9371","p1561":"726559","s011":"9f9e9d","k60":"242e3d","p0113":"5a423b","p1052":"4f4643","k66":"3a2422","i9765":"825b53","p0901":"817d7f","p0642":"433a2f","r5177":"987d72","i8215":"312c31","g126":"51454f","o99":"a18c7b","u189":"858ea1","p0477":"484036","s009":"a5a2a0","p0302":"3e2d28","k51":"301a1f","j1":"878573","p0994":"615858","s032":"a19998","p1737":"65594d","i9761":"614747","g178":"7a7c87","k59":"1d141b","p1005":"4c4342","p1594":"645d56","s010":"9c9b9c","i8153":"756a62","s012":"938f8f","g127":"574c57","i8217":"312b2a","i9767":"74514a","s031":"aaa19d","i9308":"55403c","s002":"827976","p0489":"494136","lm":"81706b","j2":"716f60","p0610":"413a30","s030":"a39a97","r4308":"6e4a42","s033":"a8a49f","p1770":"655a4d","p0518":"484239","r4378":"82655e","p1672":"3b3631","o69":"5d4e44","p1590":"625b55","p1530":"655b50","p0272":"5b443e"},have=new Set();
+const img=(n,alt='',c='')=>`<img src="${src(n)}" alt="${alt}" ${have.has(n)?'':'loading="lazy"'} style="background:#${COLR[n]||'DBB895'};${(/style="([^"]*)"/.exec(c)||[])[1]||''}" ${c.replace(/style="[^"]*"/,'')}>`;
+/* every photo is fetched ahead, in the order the page shows them, so none is seen loading */
+const kept=[],fetchImg=n=>new Promise(ok=>{if(have.has(n))return ok();const e=new Image();e.onload=e.onerror=()=>{have.add(n);kept.push(e);$$(`img[loading][src="${src(n)}"]`).forEach(x=>x.loading='eager');ok()};e.src=src(n)});
+const ahead=async(list,k=4)=>{const q=[...new Set(list)];await Promise.all(Array.from({length:k},async()=>{while(q.length)await fetchImg(q.shift())}))};
+const pics=l=>l.map(([n,at])=>`<img src="${src(n)}" alt="" style="object-position:${at}">`).join('');
+/* the six projects of the home page, each with the poses of its shoot */
+const CARDS=[
+['festival-tour',[['k66','50% 18%'],['k60','88% 50%'],['g178','50% 60%'],['g126','50% 50%']],['Copenhagen International Dance Festival'],['Dancer, Springs 2025, 2026 and 2027','Danseuse, Printemps 2025, 2026 et 2027']],
+['rouge-crepuscule',[['p1737','50% 60%'],['p1561','50% 70%'],['p1770','50% 40%']],['Rouge crépuscule'],['Dancer, November 2026','Danseuse, Novembre 2026']],
+['stretchy-jeans',[['j1','50% 62%'],['j2','50% 62%']],['Stretchy jeans'],['Creator, July 2026','Créatrice, Juillet 2026']],
+['childrens-theatre',[['p0113','60% 82%'],['p0272','50% 80%'],['p0302','50% 45%']],['Children’s theatre pieces','Pièces de théâtre pour enfants'],['Educator, July 2026','Professeure, Juillet 2026']],
+['bodies-in-flux',[['p0642','50% 30%'],['p0610','50% 80%'],['p0518','50% 90%']],['Bodies in flux'],['Dancer, June 2026','Danseuse, Juin 2026']],
+['modern-lyrical-jazz',[['s002','56% 50%'],['s009','50% 60%']],['Modern’lyrical jazz'],['Educator, 2025 to 2026','Professeure, 2025 à 2026']]];
+/* under the mouse a red label rises from the bottom of the photo */
+const GO=()=>`<span class="go" aria-hidden="true">${T('See the project','Voir le projet')}${ARR}</span>`;
+const cards=()=>$('cards').innerHTML=CARDS.map(c=>`<a class="card" href="#${c[0]}"><div class="ph sh">${pics(c[1].slice(0,1))}${GO()}</div><div class="cap"><h3>${T(c[2][0],c[2][1]||c[2][0])}</h3><p>${T(c[3][0],c[3][1])}</p></div></a>`).join('');
+const KEY=['dancer','creator','educator'];
+const SV=[
+{k:'collaborate',id:'dancer',t:['Dancer','Danseuse'],x:['Contemporary dance on stage, on film and in public spaces.','Danse contemporaine sur scène, à l’image et dans l’espace public.'],p:[['p0610','50% 78%']]},
+{k:'collaborate',id:'creator',t:['Movement direction','Direction du mouvement'],x:['Choreography and staging for music videos, stage pieces and cultural events.','Chorégraphie et mise en scène pour clips, spectacles et événements culturels.'],p:[['r4308','50% 14%']]},
+{k:'teaching',id:'educator',t:['Educator','Professeure'],x:['Classes and creative workshops for children, teenagers and adult beginners.','Cours et ateliers de création pour enfants, adolescents et adultes débutants.'],p:[['p1530','50% 74%']]}];
+const peep=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');peep.unobserve(e.target)}}),{threshold:.2});
+let words=[];
+const draw=()=>{
+ document.documentElement.lang=lang;[...marked,...$$('#project [data-fr]')].forEach(e=>e.textContent=e.dataset[lang]);
+ for(const l of['en','fr'])$(l).setAttribute('aria-pressed',l===lang);
+ $('say').innerHTML=$('say').textContent.split(' ').map(w=>`<span>${w}</span>`).join(' ');
+ $('jump').innerHTML=SV.map(s=>`<a href="#o-${s.id}">${T(...s.t)}${ARR}</a>`).join('');words=[...$('say').children];
+ const was=$$('.in').map(e=>e.classList.contains('seen'));
+ $('four').innerHTML=SV.map((s,i)=>`<section class="mv" id="o-${s.id}"><div class="im sh">${pics(s.p)}</div><div class="d in${was[i]||calm?' seen':''}"><h2>${T(...s.t)}</h2><p style="--k:1">${T(...s.x)}</p><div class="row" style="--k:2"><a class="btn pri" href="#collaborate" data-ask="${s.k}">${T('Contact me','Me contacter')}</a><a href="#wk-ix" data-see="${s.id}">${T('See the projects','Voir les projets')}</a></div></div></section>`).join('');
+ $$('.in').forEach(e=>peep.observe(e));
+
+
+ cards();$('cv-p').innerHTML=wkP.map(p=>`<li><span class="cv-y">${wkDate(p.d||'')}</span><div><b><a href="#${p.s}">${X(p.t)}</a></b><span>${[(s=>T(s[1],s[2]))(strands.find(s=>s[0]===p.k)),p.p&&X(p.p)].filter(Boolean).join('. ')}</span></div></li>`).join('');if(typeof wkDraw!=='undefined')wkDraw();spoken();named();UI.dress();tick()};
+/* descriptions read aloud follow the language too */
+const spoken=()=>$$('[alt],[aria-label]').forEach(e=>{for(const a of['alt','aria-label']){const v=e.getAttribute(a),k=a==='alt'?'enAlt':'enLab';if(!v)continue;if(FR[v])e.dataset[k]=v;const o=e.dataset[k];if(o)e.setAttribute(a,X(o))}});
+
+/* ---- scroll ---- */
+const tick=()=>{
+ const H=innerHeight,m=mainOf(shown),o=shown.v==='home'?$('top'):m.dataset.open==='photo'?m.querySelector('[data-opening]')||[...m.children].find(x=>x.tagName!=='STYLE'):null;
+ $('hd').classList.toggle('on',!o||scrollY>o.offsetHeight-70);
+ finale();if($('home').hidden)return;
+ const s=$('say').getBoundingClientRect(),k=clamp((H*.84-s.top)/(H*.6))*(words.length+3);
+ words.forEach((w,i)=>{const a=calm?1:clamp((k-i)/3);w.style.opacity=.15+.85*a*a*(3-2*a)});
+ const g=$('stg').parentNode.getBoundingClientRect();if(!calm)$('stg').style.transform=`scale(${(1+.1*clamp((H-g.top)/(H+g.height))).toFixed(4)})`};
+let lastY=0,upw=true,still=0;addEventListener('wheel',e=>{if(e.deltaY)upw=e.deltaY<0},{passive:true});/* only a hand on the page brings the bar back; a page moved by a button does not */
+addEventListener('touchmove',()=>upw=true,{passive:true});addEventListener('pointerdown',()=>upw=false,{passive:true,capture:true});addEventListener('keydown',e=>upw=/^(ArrowUp|PageUp|Home)$/.test(e.key)||e.key===' '&&e.shiftKey,{passive:true,capture:true});addEventListener('scroll',()=>{const y=scrollY,k=document.documentElement.classList;if(performance.now()<still&&y>=90){lastY=y;return}if($('nav').classList.contains('open')){lastY=y;return}if(y<90)k.remove('nohd');else if(y>lastY+5)k.add('nohd');else if(upw&&y<lastY-5)k.remove('nohd');if(Math.abs(y-lastY)>5||y<90)lastY=y},{passive:true});
+addEventListener('scroll',tick,{passive:true});addEventListener('resize',tick);
+
+/* ---- hero: the dance video, its movement stretched through time (each line of the picture can lag behind) ---- */
+const vid=$('vid');let seen=true;
+const halted=calm;let hold=false;const play=()=>{if(seen&&!halted&&!hold)vid.play().catch(()=>{})};
+const eye=new IntersectionObserver(e=>{seen=e[0].isIntersecting;seen?play():vid.pause()});eye.observe($('top'));
+
+/* the last screen: her video only plays while it is uncovered */
+const fv=$('fv'),foot=$('foot');let shownF=false;
+const finale=()=>{const v=document.documentElement.scrollHeight-scrollY-innerHeight<foot.offsetHeight-20;if(v!==shownF){shownF=v;v&&!calm?fv.play().catch(()=>{}):fv.pause()}};
+const fit=()=>{foot.classList.toggle('fits',foot.scrollHeight<=innerHeight+2);finale()};
+addEventListener('resize',fit);document.fonts?.ready.then(fit);
+
+/* on narrow screens the picture pans with her, so she never leaves the frame */
+const HX={"hero":[0.552,0.559,0.568,0.577,0.587,0.596,0.604,0.61,0.614,0.616,0.615,0.613,0.609,0.602,0.594,0.583,0.569,0.551,0.529,0.504,0.478,0.454,0.432,0.482,0.48,0.478,0.477,0.475,0.474,0.473,0.472,0.471,0.468,0.465,0.46,0.455,0.449,0.443,0.437,0.432,0.429,0.427,0.427,0.428,0.43,0.432,0.478,0.468,0.458,0.448,0.44,0.432,0.427,0.423,0.421,0.42,0.42,0.421,0.424,0.426,0.43,0.433,0.437,0.44,0.464,0.458,0.453,0.448,0.445,0.445,0.45,0.459,0.471,0.485,0.499,0.512,0.522,0.529,0.533,0.532,0.528,0.521,0.512,0.502,0.466,0.473,0.485,0.502,0.522,0.544,0.565,0.582,0.593,0.597,0.595,0.587,0.573,0.556,0.536,0.516,0.497,0.481,0.467],"end":[0.498,0.499,0.501,0.503,0.505,0.506,0.507,0.507,0.505,0.502,0.498,0.495,0.494,0.494,0.494,0.493,0.49,0.484,0.48,0.48,0.485,0.494,0.504,0.513,0.519,0.523,0.523,0.521,0.517,0.511,0.505,0.498,0.494,0.494,0.501,0.514,0.53,0.544,0.552,0.551,0.545,0.536,0.526,0.516,0.508,0.502,0.498,0.496,0.495,0.495,0.496,0.496,0.496,0.497,0.499,0.504,0.509,0.514,0.518,0.521,0.525,0.53,0.534,0.536,0.533,0.525,0.512,0.497,0.485,0.478,0.477,0.48,0.486,0.492,0.495,0.491,0.481,0.47,0.463,0.463,0.47,0.481,0.491,0.499,0.505,0.508,0.508,0.507,0.505,0.503,0.5,0.497,0.493,0.491]};
+const follow=(v,l)=>{let on=false;const f=()=>{if(!on)return;const w=v.clientWidth,h=v.clientHeight,vw=h*16/9,i=v.currentTime*25/3,a=Math.min(l.length-1,i|0),b=Math.min(l.length-1,a+1);
+  if(vw>w*1.15){const x=l[a]+(l[b]-l[a])*(i-a);v.style.objectPosition=(clamp((x*vw-w/2)/(vw-w))*100).toFixed(1)+'% 50%'}else v.style.objectPosition='';requestAnimationFrame(f)};
+ new IntersectionObserver(e=>{const n=e[0].isIntersecting;if(n&&!on){on=true;f()}on=n}).observe(v.parentNode)};
+follow(vid,HX.hero);follow(fv,HX.end);
+
+const split=(e,k=0)=>{const w=n=>{[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();for(const x of c.data){if(x===' '){f.append(' ');continue}const s=document.createElement('span');s.style.setProperty('--i',k++);s.textContent=x;f.append(s)}c.replaceWith(f)}else w(c)})};w(e);return k};
+let first=false,opened;const open_=new Promise(k=>opened=k);/* the three links answer the mouse from the first moment, even while they are still coming in */
+const idle=()=>document.documentElement.classList.add('idle');$('jump').addEventListener('pointerover',idle,{once:true});open_.then(()=>setTimeout(idle,900));
+/* ---- opening: her name parts, a cut opens between the two halves, her photos follow each other inside it, then it grows into the video ---- */
+const boot=()=>{const l=$('load');if(!l){opened();return}if(calm||location.hash.length>1&&location.hash!=='#top'||scrollY>60){l.remove();opened();return}
+ hold=true;let ready=false;const roll=()=>{ready=true;if(hold){hold=false;play()}};
+ const la=$('la'),lb=$('lb'),win=$('win'),names=['p1737','s006','p0610','r3012','s033','p0302','k66'],/* her face, so that each photo is hung with it well inside the cut; nothing moves */face=[[.64,.48],[.54,.16],[.68,.46],[.45,.55],[.62,.26],[.61,.28],[.44,.28]];split(lb,split(la));vid.pause();
+ const ims=names.map(n=>{const i=new Image();i.src=`m/${n}.webp`;i.alt='';if(n==='s006')i.style.objectPosition='50% 0';i.style.translate=face[names.indexOf(n)].map(v=>clamp(50-v*100,-7.5,7.5)+'%').join(' ');win.append(i);i.decode?.().catch(()=>{});return i}),t0=performance.now();let grow=0,skip=false,at=-1,wa=0,wb=0,sp=0;l.onclick=()=>skip=true;
+ const io=x=>x<.5?8*x**4:1-(-2*x+2)**4/2,root=document.documentElement.classList,end=()=>{l.remove();root.remove('wait');opened();tick()};root.add('wait');
+ const run=now=>{if(!l.isConnected)return;if(scrollY>60){roll();return end()}
+  const t=(now-t0)/1000,W=innerWidth,H=innerHeight,tall=W<=H,ok=ims.every(i=>i.complete)&&vid.readyState>2;
+  const hw0=tall?W*.33:W*.125,hh0=tall?H*.2:Math.min(W*.17,H*.4),p=io(clamp((t-.15)/.8));
+  if(!ready&&((ok&&t>2.2)||t>3.2||skip)){roll();win.style.opacity=0;grow=now}
+  const x=grow?io(clamp((now-grow)/1050)):0,i=Math.min(ims.length-1,Math.floor((t-.3)/.27));if(x>.85)root.remove('wait');if(i!==at&&i>=0){at=i;ims.forEach((e,j)=>e.classList.toggle('on',j<=i))}
+  if(!wa){wa=la.offsetWidth;wb=lb.offsetWidth;sp=parseFloat(getComputedStyle(la).fontSize)*.15}
+  const off=tall?0:(wa-wb)/2*(1-x),big=1+x*x*(Math.max(W/hw0,H/hh0)*.62),hw=hw0*p*big,hh=hh0*p*big,X=W/2+off,Y=H/2;
+  const x0=X-hw,x1=X+hw,y0=Y-hh,y1=Y+hh;
+  $('red').style.clipPath=p>0?`path(evenodd,"M0 0H${W}V${H}H0ZM${x0} ${y0}H${x1}V${y1}H${x0}Z")`:'';
+  Object.assign(win.style,{left:X-hw0*1.2+'px',top:Y-hh0*1.2+'px',width:hw0*2.4+'px',height:hh0*2.4+'px',visibility:p>0&&x<.02?'visible':'hidden'});
+  const g=sp+W*.012*p;la.style.opacity=lb.style.opacity=tall?1-clamp((x-.04)/.16):1;if(tall){la.style.transform=`translate3d(${W/2-wa/2}px,calc(-100% - ${hh+4}px),0)`;lb.style.transform=`translate3d(${W/2-wb/2}px,${hh}px,0)`}
+  else{la.style.transform=`translate3d(${X-hw-g-wa}px,-50%,0)`;lb.style.transform=`translate3d(${X+hw+g}px,-50%,0)`}
+  if(x>=1)return end();requestAnimationFrame(run)};requestAnimationFrame(run)};
+
+/* ---- portfolio: every photo whole, in rows beside the name of the group; click opens it full screen ---- */
+const PF=["k60","r4378","s002","p0610","k66","p0477","r4308","s009","k51","p0302","k59","lm","s030","p0272","i8215","i9761","s010","g178","p0489","g126","i9308","s011","p1737","i8217","p1530","j1","i9765","s032","j2","p1052","r5177","s033","o69","p1590","u189","i9767","s031","p1770","o99"],PR={"k60":1.5,"k66":0.667,"k51":0.667,"k59":1.5,"i8215":1.5,"g178":0.667,"g126":0.667,"i8217":1.5,"o69":1.5,"u189":0.667,"o99":1.5,"r4378":1.5,"r4308":0.667,"lm":1.5,"i9761":1.5,"i9308":0.667,"i9765":1.5,"r5177":1.5,"i9767":1.5,"j1":0.75,"j2":0.75,"s002":1.823,"s009":0.667,"s030":0.904,"s010":0.667,"s011":0.667,"s032":0.727,"s033":0.667,"s031":0.646,"p0610":0.75,"p0477":0.751,"p0302":0.75,"p0272":0.75,"p0489":0.75,"p1737":0.75,"p1530":0.75,"p1052":0.75,"p1590":0.75,"p1770":0.75};
+const rowsOf=l=>{const s=innerWidth<=700,rows=[],full=s?1.2:2.9;let row=[],w=0;for(const n of l){row.push(n);w+=PR[n];if(w>=full){rows.push(row);row=[];w=0}}if(row.length)w<full*.62&&rows.length?rows.at(-1).push(...row):rows.push(row);
+ return rows.map(r=>`<div>${r.map(n=>`<button style="--r:${PR[n]}" data-n="${n}" aria-label="Open photo">${img(n)}</button>`).join('')}</div>`).join('')};
+let narrow=null;const pfDraw=()=>{const s=innerWidth<=700;if(s===narrow)return;narrow=s;$$('.mos').forEach(m=>m.innerHTML=rowsOf(m.dataset.l.split(' ')))};
+pfDraw();addEventListener('resize',pfDraw);
+/* ---- the reel: one long strip of photos, all at the same height and never enlarged. In the middle of the screen the strip is at its
+   natural width; towards both edges it is squeezed, more and more. Moving along the strip therefore pushes every photo the same way,
+   always: nothing swells, nothing springs back. Any number of photos works ---- */
+const FX={k60:.78,i8215:.33,i8217:.48,o99:.53,r4378:.6,lm:.42,i9761:.3,i9765:.6,r5177:.47,i9767:.38},reel=$('reel');
+const slab=PF.map((n,i)=>{const b=document.createElement('button');b.setAttribute('aria-label','Photo '+(i+1));b.dataset.i=i;b.style.visibility='hidden';b.innerHTML=`<img src="${src(n)}" alt="" decoding="async" draggable="false">`;reel.append(b);return{b,im:b.firstChild,r:PR[n],f:FX[n]??.5}});
+const RN=slab.length,SL=.42,SR=.3;/* how thin a photo gets as it leaves the middle, left and right */let rg=null,rp=0,rt=0,rk=16,rOn=false,rLast=0,drag=null,dragged=false,rn=-1,came=false,used=false,inv=0;
+/* sizes: a and z are the widths kept for the squeezed photos on the left and on the right */
+const solve=(f,lo,hi)=>{for(let n=0;n<40;n++){const m=(lo+hi)/2;f(m)<0?lo=m:hi=m}return(lo+hi)/2};
+const rMeasure=()=>{const W=reel.clientWidth,H=reel.clientHeight,small=W<700,top=64+reel.firstElementChild.offsetHeight+(small?18:26),h=Math.min(H-top-(small?90:46),W*(small?.98:1.2)),y=top+(H-top-h)*(small?.25:.35),part=rg?.max?rp/rg.max:0,to=rg?.max?rt/rg.max:0;
+ let U=0;for(const o of slab){o.w=h*o.r;o.u=U;U+=o.w;const b=o.b.style,m=o.im.style;b.height=m.height=h+'px';m.width=o.w+'px'}
+ const a=W*(small?.1:.29),z=W*(small?.1:.115),left=l=>a*(1-Math.exp(-SL*l/a));rg={W,h,y,U,a,z,left,max:U<=W?0:solve(l=>l-left(l)-(U-W),0,U)};rp=part*rg.max;rt=to*rg.max};
+const rEdge=l=>{const{W,U,z,left}=rg;return rg.max?solve(r=>left(l)+r-l+z*(1-Math.exp(-SR*(U-r)/z))-W,l,U):U};
+const reelDraw=l=>{const{W,U,a,z,y,left}=rg,r=rEdge(l),L=left(l),e0=Math.exp(-SL*l/a),e1=Math.exp(-SR*(U-r)/z),shift=rg.max?0:(W-U)/2;
+ const at=u=>u<l?a*(Math.exp(SL*(u-l)/a)-e0):u<=r?L+u-l+shift:W-z*(Math.exp(-SR*(u-r)/z)-e1);let x0=at(0);
+ for(const o of slab){const x1=at(o.u+o.w),w=x1-x0,b=o.b.style;if(w<.6)b.visibility='hidden';else{b.visibility='';b.transform=`translate3d(${x0.toFixed(2)}px,${y.toFixed(1)}px,0)`;b.width=Math.min(w+.7,o.w).toFixed(2)+'px';o.im.style.transform=`translate3d(${Math.min(0,Math.max(w-o.w,w/2-o.f*o.w)).toFixed(2)}px,0,0)`}x0=x1}
+ const k=rg.max?l/rg.max:0,f=l+(r-l)*k;let n=slab.findIndex(o=>f<o.u+o.w);if(n<0)n=RN-1;if(n!==rn){rn=n;$('rcount').textContent=`${n+1} / ${RN}`}$('rprev').disabled=rt<1;$('rnext').disabled=rt>rg.max-1;};
+const reelRun=now=>{if(!rOn)return;requestAnimationFrame(reelRun);const dt=Math.min(.05,(now-rLast)/1000);rLast=now;
+ /* until one scrolls, the strip slides a little to the left and comes back, slowly, again and again: there is more on the right */
+ if(!used&&!calm&&!rt&&rg.max&&!(inv&&now>inv+6200)){if(rp===rt&&!inv)inv=now+500;if(inv){const t=(now-inv)%4200/1900;rp=now<inv||t>=1?0:(rg.W<700?rg.W*.72:260)*Math.sin(Math.PI*t)**2;reelDraw(rp);return}}
+ if(rp===rt)return;rp=Math.abs(rt-rp)<.15||calm?rt:rp+(rt-rp)*(1-Math.exp(-dt*rk));reelDraw(rp)};
+const rSet=(x,k=16)=>{used=true;reel.classList.add('used');rk=k;rt=Math.min(rg.max,Math.max(0,x))};
+new IntersectionObserver(e=>{const n=e.at(-1).isIntersecting;if(n&&!rOn){rOn=true;rLast=performance.now();rMeasure();/* the first time, the strip runs in from further along and settles on the first photo: one sees that it is long */if(!came&&!rt&&!calm){rp=Math.min(rg.max,rg.W*1.25);rk=2.4}came=true;reelDraw(rp);requestAnimationFrame(reelRun)}rOn=n}).observe(reel);
+const rFit=()=>{if(rOn){rMeasure();reelDraw(rp)}};addEventListener('resize',rFit);document.fonts?.ready.then(rFit);
+/* sideways only: trackpad, tilted wheel or shift and wheel, mouse drag, finger, arrow keys, the two arrows */
+reel.addEventListener('wheel',e=>{const side=Math.abs(e.deltaX)>Math.abs(e.deltaY);if(e.ctrlKey||!side&&!e.shiftKey)return;e.preventDefault();rSet(rt+(side?e.deltaX:e.deltaY)*(e.deltaMode?32:1)*1.2,14)},{passive:false});
+reel.addEventListener('pointerdown',e=>{if(e.button||e.target.closest('.rnav'))return;rt=rp;drag={x:e.clientX,s:rt,id:e.pointerId,v:0,t:e.timeStamp,l:e.clientX};dragged=false});
+addEventListener('pointermove',e=>{if(!drag||e.pointerId!==drag.id)return;const dx=e.clientX-drag.x;if(!dragged&&Math.abs(dx)<7)return;dragged=true;reel.classList.add('grab');drag.v=.75*drag.v+.25*(e.clientX-drag.l)/Math.max(1,e.timeStamp-drag.t);drag.l=e.clientX;drag.t=e.timeStamp;rSet(drag.s-dx*1.25,30)},{passive:true});
+const drop=e=>{if(!drag||e.pointerId!==drag.id)return;const g=drag;drag=null;reel.classList.remove('grab');if(dragged&&e.type==='pointerup'&&e.timeStamp-g.t<90)rSet(rt-g.v*330,4);setTimeout(()=>dragged=false,0)};addEventListener('pointerup',drop);addEventListener('pointercancel',drop);
+/* any photo opens full screen, open or folded */
+reel.addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(!b||dragged)return;bi=+b.dataset.i;showB();$('box').showModal()});
+$('box').addEventListener('close',()=>{if(shown.v!=='portfolio')return;const o=slab[(bi+RN)%RN],r=rEdge(rt);if(o.u<rt||o.u+o.w>r)rSet(o.u+o.w/2-(r-rt)/2,6)});
+/* one step brings in the next photo that is not yet whole */
+const rStep=d=>{const r=rEdge(rt);if(d>0){const o=slab.find(o=>o.u+o.w>r+2);if(o)rSet(o===slab[RN-1]?rg.max:solve(l=>rEdge(l)-(o.u+o.w),rt,rg.max),6)}else{const o=slab.findLast(o=>o.u<rt-2);if(o)rSet(o.u,6)}};
+$('rprev').onclick=()=>rStep(-1);$('rnext').onclick=()=>rStep(1);
+addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(!d||!rOn||shown.v!=='portfolio'||$('box').open)return;e.preventDefault();rStep(d)});
+let bi=0;const bl=PF,showB=()=>{const n=bl.length;$('box').querySelector('img').src=src(bl[bi=(bi+n)%n]);/* the next ones are fetched ahead, for quick clicks */for(const d of[1,2,3,-1,-2])new Image().src=src(bl[(bi+d+n)%n])};
+document.addEventListener('click',e=>{const b=e.target.closest('.mos button');if(!b)return;bi=bl.indexOf(b.dataset.n);showB();$('box').showModal()});
+$('box').onclick=e=>{const d=e.target.closest('[data-b]')?.dataset.b;if(d==='0'||e.target.tagName==='IMG')$('box').close();else if(d){bi+=+d;showB()}};
+$('box').onkeydown=e=>{if(e.key==='ArrowRight'){bi++;showB()}if(e.key==='ArrowLeft'){bi--;showB()}};
+
+
+/* ---- pages: one router on the address, one short fade ---- */
+const PAGES=['about','cv','work','portfolio','sponsors','collaborate'],root=document.documentElement,coll=$('sec-collaborate'),proj=$('project');
+/* where each project photo is held on its page, so that heads and raised arms stay in the frame */
+const PP={'stretchy-jeans':'50% 60%','festival-tour':'50% 8%','rouge-crepuscule':'50% 50%','bodies-in-flux':'50% 10%','operation-piece-jaune':'50% 15%','mean-girls':'50% 55%','pere-noel':'50% 15%','espoir':'50% 60%','childrens-theatre':'50% 85%','modern-lyrical-jazz':'68% 50%','adult-beginners':'50% 35%','freelance-consultant':'50% 45%'};
+const mainOf=t=>t.v==='home'?$('home'):t.v==='project'?proj:$('p-'+t.v);
+const parse=h=>{let id=h.slice(1);try{id=decodeURIComponent(id)}catch(x){}const p=P.findIndex(x=>x.s===id);
+ if(PAGES.includes(id))return{v:id};if(p>=0)return{v:'project',p};const e=id&&id!=='top'&&$(id);
+ if(e&&($('home').contains(e)||e===coll))return{v:'home',at:id};const m=e&&e.closest('main.page');return m?{v:m.id.slice(2),at:id}:{v:'home'}};
+const inPage=m=>$$('img',m).map(i=>/m\/([^/]+)\.webp$/.exec(i.getAttribute('src')||'')?.[1]).filter(Boolean);
+
+let shown={v:'home'},cur={v:'home',h:''};
+const pos=new Map(),last={},newKey=()=>Date.now()+Math.random();
+try{history.scrollRestoration='manual'}catch(x){}
+
+const L=(en,fr)=>`<span data-en="${en}" data-fr="${fr}">${T(en,fr)}</span>`;
+/* YouTube plays in the page on the real site; the preview frame blocks other sites, so there the picture links to the video */
+const YT=/claude(usercontent)?\./.test(location.hostname)||!!window.claude;
+const LX=s=>L(s,fr(s)),nb=s=>s.replace(/ ([:?!;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0'),L2=a=>L(a[0],nb(a[1]));
+const film=(p,id)=>`<div class="yt"><a href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener"${YT?'':` data-yt="${id}" data-t="${p.t}"`}><img src="m/yt-rouge.jpg" alt=""><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>${YT?L('Watch on YouTube','Voir sur YouTube'):L('Play the video','Lancer la vidéo')}</span></a></div>`;
+/* one click on the picture and the video plays right there */
+document.addEventListener('click',e=>{const a=e.target.closest?.('a[data-yt]');if(!a||e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;e.preventDefault();a.outerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${a.dataset.yt}?autoplay=1&rel=0" title="${a.dataset.t}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`});
+const fill=i=>{const p=P[i],n=P[(i+1)%P.length],v=P[(i+P.length-1)%P.length],more=p.pic.slice(1);if(proj.dataset.s===p.s)return;proj.dataset.s=p.s;
+ const yt=p.l?.map(l=>/youtube\.com\/watch\?v=([\w-]+)/.exec(l[1])?.[1]).find(Boolean),li=(p.l||[]).filter(l=>!yt||!l[1].includes(yt)),jeans=p.s==='stretchy-jeans',st=STORY[p.s];
+ proj.innerHTML=`<div class="duo${yt?' film':''}">${yt?film(p,yt):`<div class="pic"><img src="${src(p.pic[0])}" alt="" decoding="sync" style="object-position:${PP[p.s]||'50% 30%'}"></div>`}<div><h1>${LX(p.t)}</h1><p class="lead">${LX(p.x)}</p>${p.d||p.p?`<p class="date">${[p.d&&L(p.d,wkFr(p.d)),p.p&&LX(p.p)].filter(Boolean).join('. ')}</p>`:''}${st?.b?st.b.map(b=>`<p>${L2(b)}</p>`).join(''):p.b.map(b=>`<p>${LX(b)}</p>`).join('')}${li.length||!p.real&&!yt?`<div class="end">${li.map(l=>`<a class="btn" href="${l[1]}">${LX(l[0])}</a>`).join('')}${p.real||yt?'':`<small>${L('Portrait photo. Project photos to come.','Portrait. Photos du projet à venir.')}</small>`}</div>`:''}</div></div>
+${st?.r?`<section class="tale"><blockquote><p>${L2(st.q)}</p>${st.w?`<cite>${L2(st.w)}</cite>`:''}</blockquote><div>${st.r.map(x=>`<p>${L2(x)}</p>`).join('')}</div></section>`:''}
+${p.c.length?`<div class="more-in">${p.c.length?`<aside class="cred"><h2>${L('Credits','Crédits')}</h2><dl>${p.c.map(c=>`<div><dt>${LX(c[0])}</dt><dd>${LX(c[1])}</dd></div>`).join('')}</dl></aside>`:''}</div>`:''}
+${jeans?`<div class="gal"><video src="m/jeans.mp4" poster="m/jeans.jpg" muted loop playsinline controls style="aspect-ratio:9/16"></video>${more.map(m=>`<img src="${src(m)}" alt="${p.t}">`).join('')}</div>`:more.length?`<div class="mos" data-l="${more.join(' ')}">${rowsOf(more)}</div>`:''}<div class="pn" role="navigation" aria-label="Projects"><a class="pv" href="#${v.s}">${ARR}<span><small>${L('Previous','Précédent')}</small><b>${LX(v.t)}</b></span></a><a class="mid" href="#work">${L('All projects','Tous les projets')}</a><a href="#${n.s}"><span><small>${L('Next','Suivant')}</small><b>${LX(n.t)}</b></span>${ARR}</a></div>`};
+
+const named=()=>{const a=shown.v==='project'?X(P[shown.p].t):shown.v==='cv'?T('My CV','Mon CV'):$$('#nav a').find(a=>a.hash==='#'+shown.v)?.textContent;document.title=(a?a+' | ':'')+'Ombline de Vanssay'};
+const shut=()=>{$('nav').classList.remove('open');$('menu').setAttribute('aria-expanded','false')};
+const yOf=id=>{const e=$(id);if(!e)return 0;return Math.max(0,e.getBoundingClientRect().top+scrollY-(e.matches('.mv')?0:e.id==='sec-work'?30:64))};
+const show=(t,y)=>{const m=mainOf(t),l=$('load');UI.stop();if(t.v==='project'){fill(t.p);spoken();UI.dress(proj)}
+ $$('main').forEach(x=>x.hidden=x!==m);const c=t.v==='collaborate'?m:$('home');if(coll.parentNode!==c)c.append(coll);
+ const ch=coll.querySelector('h2');if(c===m&&t.v!=='home'){ch.setAttribute('role','heading');ch.setAttribute('aria-level','1')}else{ch.removeAttribute('role');ch.removeAttribute('aria-level')}
+ shown=t;root.dataset.at=t.v;shut();if($('box').open)$('box').close();named();
+ $$('#nav a,#fl a').forEach(a=>{const on=a.hash==='#'+t.v?'page':t.v==='project'&&a.hash==='#work'||t.v==='cv'&&a.hash==='#about'?'true':'';on?a.setAttribute('aria-current',on):a.removeAttribute('aria-current')});
+ if(l&&(t.v!=='home'||t.at||y>200)){l.remove();vid.style.transform='';hold=false;root.classList.remove('wait');opened()}
+ const v=proj.querySelector('video');if(v)t.v==='project'&&!calm?v.play().catch(()=>{}):v.pause();
+ scrollTo({top:typeof y==='function'?y():y||0,behavior:'instant'});fit();tick();UI.lift(m);requestAnimationFrame(UI.under)};
+const focusTo=(t,link)=>{const m=mainOf(t),e=link||(t.at&&$(t.at)?.querySelector('h2,h3'))||m.querySelector('h1,[aria-level="1"]');if(!e)return;if(!link)e.tabIndex=-1;e.focus({preventScroll:true})};
+
+/* the page changes at once, under one short cross-fade; the header does not move */
+const swap=(t,y,then)=>{const f=()=>{if(cur!==t)return;show(t,y);then?.()};if(calm||!document.startViewTransition)return f();
+ const v=document.startViewTransition(f);for(const p of[v.ready,v.finished,v.updateCallbackDone])p.catch(()=>{})};
+
+const go=(h,{link,k,first}={})=>{const t={...parse(h),h,k:k||newKey()},same=t.v===cur.v&&t.p===cur.p,trav=!!k;
+ if(!first&&!trav&&h===cur.h&&!link){shut();return}
+ pos.set(shown.k,scrollY);last[shown.v]=scrollY;
+ if(!trav){if(first||!link||h===location.hash){t.k=first||!link?t.k:cur.k;try{history.replaceState({k:t.k},'')}catch(x){}}else try{history.pushState({k:t.k},'',h)}catch(x){location.hash=h}}
+ const from=cur;cur=t;
+ const y=trav&&pos.has(k)?pos.get(k):t.at?()=>yOf(t.at):link?.matches('.mid')&&last[t.v]!=null?last[t.v]:0;
+ if(first){show(t,t.at?y:+root.dataset.y||0);if(t.at)document.fonts?.ready.then(()=>{if(cur===t&&Math.abs(scrollY-yOf(t.at))<400)scrollTo({top:yOf(t.at),behavior:'instant'})});return}
+ if(same&&shown===from){shown=t;shut();const yy=typeof y==='function'?y():y;trav?scrollTo({top:yy,behavior:'instant'}):UI.to(yy);if(!trav)focusTo(t);return}
+ swap(t,y,()=>focusTo(t,from.v==='project'&&trav&&$$(`a[href="#${P[from.p].s}"]`,mainOf(t)).find(a=>{const r=a.getBoundingClientRect();return r.height&&r.bottom>0&&r.top<innerHeight})))};
+const enter=()=>go(location.hash,{first:true});
+const moved=()=>{const k=history.state?.k;if(location.hash===cur.h&&(!k||k===cur.k))return;go(location.hash,{k})};
+addEventListener('popstate',moved);addEventListener('hashchange',moved);
+document.addEventListener('click',e=>{const a=e.target.closest?.('a[href^="#"]');if(!a||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();if(a.matches('.bt')){UI.to(0);focusTo(shown);return}const d=a.dataset;
+ if(d.ask&&$('k-'+d.ask))$('k-'+d.ask).checked=true;else if('kind'in d)($('k-'+d.kind)||$('k-sponsor')).checked=true;if(d.see){wkS=d.see;wkDraw()}go(a.getAttribute('href'),{link:a})});
+
+/* ---- work experience page: every project by year, one very large photo beside the list ---- */
+let wkS='all',wkOn='',wkMute=0,wkMx=-1,wkMy=-1,wkRaf=0;
+const wkMON=['January','February','March','April','May','June','July','August','September','October','November','December'],wkMFR=['Janvier','Février','Mars','Avril','Mai','Juin','Juillet','Août','Septembre','Octobre','Novembre','Décembre'];
+const wkY=p=>Math.max(0,...(p.d?.match(/\d{4}/g)||[]).map(Number)),wkKey=p=>wkY(p)*100+wkMON.findIndex(m=>p.d?.startsWith(m))+1;
+const wkP=[...P].sort((a,b)=>wkKey(b)-wkKey(a));
+const wkFr=d=>d.replace(/^[A-Z][a-z]+/,m=>wkMON.includes(m)?wkMFR[wkMON.indexOf(m)]:m==='Springs'?'Printemps':m).replace(' and ',' et ').replace(' to ',' à '),wkDate=d=>T(d,wkFr(d));
+/* where each photo is framed in the tall window, so heads and hands stay in; and its own proportions on phones */
+const wkPos={k66:'50% 0',j1:'50% 55%',p1737:'50% 34%',p0642:'50% 0',p1594:'50% 15%',p1590:'50% 40%',s031:'50% 8%',p1052:'50% 38%',p0113:'50% 90%',s002:'58% 50%',p1672:'50% 20%',p0994:'50% 45%'},wkAr={k66:'2/3',s031:'2/3',s002:'9/5'};
+const wkImg=(p,ar)=>img(p.pic[0],'',`style="object-position:${wkPos[p.pic[0]]||'50% 30%'}${ar?`;aspect-ratio:${wkAr[p.pic[0]]||'3/4'}`:''}"`);
+const wkWide=matchMedia('(min-width:901px) and (hover:hover)');
+const wkName=k=>{const s=strands.find(s=>s[0]===k);return T(s[1],s[2])};
+const wkShow=(s,quick)=>{if(s===wkOn)return;const st=$('wk-st'),to=st.querySelector(`[data-p="${s}"]`),from=st.querySelector('.on');if(!to)return;
+ wkOn=s;$$('.wk-e',$('wk-list')).forEach(e=>e.classList.toggle('on',e.dataset.p===s));
+ st.classList.toggle('cut',!!quick);from?.classList.remove('on');to.classList.add('on')};
+const wkSpot=quick=>{if($('p-work').hidden||!wkWide.matches)return;const c=innerHeight*.46;let b='',m=1e9,now_=1e9;
+ $$('.wk-e',$('wk-list')).forEach(e=>{const r=e.getBoundingClientRect(),d=Math.abs((r.top+r.bottom)/2-c);if(e.dataset.p===wkOn)now_=d;if(d<m){m=d;b=e.dataset.p}});if(b&&(quick||now_-m>50))wkShow(b,quick)};
+const wkList=()=>{const l=wkP.filter(p=>wkS==='all'||p.k===wkS),ys=[...new Set(l.map(wkY))];
+ $('wk-note').hidden=l.every(p=>p.real);
+ $('wk-list').innerHTML=ys.map(y=>`<div class="wk-g"><div class="wk-yr">${y||T('Also','Aussi')}</div><div>${l.filter(p=>wkY(p)===y).map(p=>`<a class="wk-e wk-go${p.s===wkOn?' on':''}" data-p="${p.s}" href="#${p.s}"><div class="wk-ph">${wkImg(p,1)}</div><div class="wk-tx"><h2>${X(p.t)}</h2><p class="wk-m">${wkName(p.k)}<i>${[p.d&&wkDate(p.d),p.p&&X(p.p)].filter(Boolean).join('<br>')}</i></p><p class="wk-x">${X(p.x)}</p><span class="wk-l">${T('See the project','Voir le projet')}${ARR}</span></div></a>`).join('')}</div></div>`).join('');UI.dress($('wk-list'))};
+function wkDraw(){
+ $('wk-fil').setAttribute('aria-label',T('Show','Afficher'));
+ $('wk-fil').innerHTML=['all',...KEY,'business'].map(k=>`<button data-s="${k}" aria-pressed="${k===wkS}">${wkName(k)}<small>${k==='all'?P.length:P.filter(p=>p.k===k).length}</small></button>`).join('');
+ $('wk-st').innerHTML=wkP.map(p=>`<a class="wk-go" data-p="${p.s}" href="#${p.s}" tabindex="-1" aria-hidden="true"><div class="wk-ph">${wkImg(p)}${GO()}</div></a>`).join('');
+ const was=wkOn;wkOn='';wkList();const l=$$('.wk-e',$('wk-list')).map(e=>e.dataset.p);wkShow(l.includes(was)?was:l[0],true)}
+$('wk-fil').onclick=e=>{const s=e.target.closest('button')?.dataset.s;if(!s||s===wkS)return;wkS=s;
+ $$('button',$('wk-fil')).forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===s));wkList();
+ const y=$('wk-ix').getBoundingClientRect().top-(wkWide.matches?0:64)+(root.classList.contains('nohd')?64:0);if(y<0){UI.stop();scrollTo({top:scrollY+y,behavior:'instant'})}
+ wkMute=performance.now()+200;const f=$('wk-list').querySelector('.wk-e').dataset.p;if(f===wkOn)$('wk-list').querySelector('.wk-e').classList.add('on');else wkShow(f);};
+/* the photo follows the project being read, the one under the mouse, or the one in focus */
+addEventListener('scroll',()=>{if(wkRaf||performance.now()<wkMute)return;wkRaf=requestAnimationFrame(()=>{wkRaf=0;wkSpot()})},{passive:true});
+wkWide.addEventListener('change',()=>wkSpot(true));
+$('wk-list').addEventListener('pointermove',e=>{if(e.clientX===wkMx&&e.clientY===wkMy)return;wkMx=e.clientX;wkMy=e.clientY;const a=e.target.closest('.wk-e');if(a&&wkWide.matches)wkShow(a.dataset.p)});
+$('wk-list').addEventListener('focusin',e=>{const a=e.target.closest('.wk-e');if(a&&wkWide.matches){wkMute=performance.now()+300;wkShow(a.dataset.p)}});
+/* beside the large photo, a click on the text counts as a click on that photo, so the photo is what travels */
+$('wk-list').addEventListener('click',e=>{const a=e.target.closest('.wk-e');if(!a||!wkWide.matches||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();e.stopPropagation();wkShow(a.dataset.p,true);$('wk-st').querySelector('.on').click()},true);
+
+/* ---- controls ---- */
+$('en').onclick=()=>{still=performance.now()+500;lang='en';draw()};$('fr').onclick=()=>{still=performance.now()+500;lang='fr';draw()};
+/* the bar comes back when one touches the small Menu, or takes the mouse up to where the bar was. On a narrow screen the menu opens at once */
+const back=()=>root.classList.remove('nohd');
+/* the last screen has every link already, so the small Menu steps aside */
+new IntersectionObserver(e=>$('peek').classList.toggle('off',e.at(-1).isIntersecting)).observe(document.querySelector('.fb'));
+$('peek').onclick=()=>{const h=$('hd');h.style.transition='none';back();h.offsetWidth;h.style.transition='';if(innerWidth<=1080){$('nav').classList.add('open');$('menu').setAttribute('aria-expanded','true')}};
+addEventListener('pointermove',e=>{if(e.pointerType==='mouse'&&e.clientY<(e.target.closest?.('.fil')?10:84)&&e.movementY<=0)back()},{passive:true});
+$('menu').onclick=()=>$('menu').setAttribute('aria-expanded',$('nav').classList.toggle('open'));
+/* the CV: saved as a PDF where the viewer allows it, otherwise its page opens */
+let saver;try{saver=window.claude?.use?.('downloads')}catch(x){}
+$('cvb').addEventListener('click',async e=>{if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();e.stopPropagation();const page=()=>go('#cv',{link:$('cvb')});
+ try{const d=await Promise.race([saver,new Promise(r=>setTimeout(r,2500))]);if(!d){const l=document.createElement('a');l.href=`m/cv-${lang}.pdf`;l.download='CV Ombline de Vanssay.pdf';l.click();return}
+  const r=await fetch(`m/cv-${lang}.pdf`);if(!r.ok)return page();const data=await r.blob();await d.save({filename:'CV Ombline de Vanssay.pdf',data})}
+ catch(x){if(!/declin|cancel|denied|abort/i.test((x?.code||'')+(x?.name||'')+(x?.message||'')))page()}});
+/* the message opens, already written, in the visitor's own email app, addressed to Ombline */
+$('form').onsubmit=e=>{e.preventDefault();const v=i=>$(i).value.trim(),k=document.querySelector('[name=kind]:checked').parentNode.textContent.trim();
+ location.href='mailto:ombline.devanssay@gmail.com?subject='+encodeURIComponent(k+' | '+v('name'))+'&body='+encodeURIComponent([v('msg'),[v('name'),v('org'),v('email')].filter(Boolean).join('\n')].join('\n\n').replace(/\r?\n/g,'\r\n'));$('ok').hidden=false};
+const ids=['name','email','org','msg'],hot=window.claude?.hot;
+hot?.snapshot?.(()=>({lang,h:cur.h||'#top',y:scrollY,f:ids.map(i=>$(i).value),k:document.querySelector('[name=kind]:checked').value}));
+let keepT=0;const keep=()=>{clearTimeout(keepT);keepT=setTimeout(()=>{try{sessionStorage.setItem('odv',JSON.stringify({h:cur.h||'#top',y:scrollY,t:Date.now()}))}catch(x){}},200)};
+addEventListener('scroll',keep,{passive:true});addEventListener('hashchange',keep);
+const start=d=>{if(d?.h){if(d.h!==(location.hash||'#top'))try{history.replaceState(null,'',d.h)}catch(x){}root.dataset.y=d.y|0;if(d.h!=='#top'||d.y>200)$('load')?.remove()}if(d?.f){lang=d.lang;ids.forEach((i,j)=>$(i).value=d.f[j]);$('k-'+d.k).checked=true}ahead(['p1737','s006','p0610','r3012','s033','p0302','k66'],7).then(()=>ahead([...SV.map(s=>s.p[0][0]),'k59',...CARDS.map(c=>c[1][0][0])],6)).then(async()=>{first=true;await open_;return ahead([...inPage(mainOf(shown)),...$$('main.page').flatMap(inPage),...P.map(p=>p.pic[0]),'p0302','s012',...P.flatMap(p=>p.pic)],5)}).then(()=>fv.preload='auto');
+ boot();draw();fit();enter()};
+hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>
